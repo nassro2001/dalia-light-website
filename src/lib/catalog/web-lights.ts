@@ -530,6 +530,28 @@ export const lightGroups: LightGroup[] = [
     },
   },
   {
+    lights: [{ cct: 3000, ref: "MH76-12" }],
+    lighting: "3000K, allumage tactile",
+    // Applique LED Cerceau laiton tactile (anneau opale, dôme en laiton) : salle de bain chic, intérieur seulement.
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/led-mh76-12-interieur-3000.webp" },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH76-14" }],
+    // Applique LED Corde laiton (disque en laiton, deux anneaux de corde lumineuse) : chambre bohème, intérieur seulement.
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/led-mh76-14-interieur-3000.webp" },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH76-11" }],
+    // Applique LED Rouleau laiton (tube opale, bagues et arceau en laiton) : entrée avec console en marbre, intérieur seulement.
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/led-mh76-11-interieur-3000.webp" },
+    },
+  },
+  {
     lights: [{ cct: 3000, ref: "MH62-20/7W" }],
     // Applique LED Navette petit modèle (face allumée + faisceaux haut et bas) : chambre d'enfant, pergola avec hamac au crépuscule.
     scenes: {
