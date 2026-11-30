@@ -748,6 +748,54 @@ export const lightGroups: LightGroup[] = [
     off: { interieur: "/catalogue/scenes/led-mh82-11-interieur-eteinte.webp" },
   },
   {
+    lights: [
+      { cct: 3000, ref: "MH82-12" },
+      { cct: 4000, ref: "MH82-12" },
+      { cct: 6500, ref: "MH82-12" },
+    ],
+    // Applique LED Réglette miroir chromée petit modèle (3 couleurs, interrupteur) : au-dessus du miroir d'une salle de bain, intérieur seulement.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/led-mh82-12-interieur-3000.webp",
+        4000: "/catalogue/scenes/led-mh82-12-interieur-4000.webp",
+        6500: "/catalogue/scenes/led-mh82-12-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/led-mh82-12-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH82-14" },
+      { cct: 4000, ref: "MH82-14" },
+      { cct: 6500, ref: "MH82-14" },
+    ],
+    // Applique LED Réglette tableau alu (3 couleurs, interrupteur) : au-dessus d'un tableau dans un salon, intérieur seulement.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/led-mh82-14-interieur-3000.webp",
+        4000: "/catalogue/scenes/led-mh82-14-interieur-4000.webp",
+        6500: "/catalogue/scenes/led-mh82-14-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/led-mh82-14-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH82-3" },
+      { cct: 4000, ref: "MH82-3" },
+      { cct: 6500, ref: "MH82-3" },
+    ],
+    // Applique LED Double spot chêne noir (3 couleurs, interrupteur) : au-dessus d'un bureau scandinave, intérieur seulement.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/led-mh82-3-interieur-3000.webp",
+        4000: "/catalogue/scenes/led-mh82-3-interieur-4000.webp",
+        6500: "/catalogue/scenes/led-mh82-3-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/led-mh82-3-interieur-eteinte.webp" },
+  },
+  {
     lights: [{ cct: 3000, ref: "MH62-20/7W" }],
     // Applique LED Navette petit modèle (face allumée + faisceaux haut et bas) : chambre d'enfant, pergola avec hamac au crépuscule.
     scenes: {
