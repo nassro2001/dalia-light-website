@@ -69,6 +69,7 @@ export const lightGroups: LightGroup[] = [
         6500: "/catalogue/scenes/led-5915-2-interieur-6500.webp",
       },
     },
+    off: { interieur: "/catalogue/scenes/led-5915-2-interieur-eteinte.webp" },
   },
   {
     // Une seule teinte : pas de choix d'éclairage, seulement le décor.
