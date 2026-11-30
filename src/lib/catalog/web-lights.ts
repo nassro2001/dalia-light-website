@@ -488,7 +488,7 @@ export const lightGroups: LightGroup[] = [
       { cct: 3000, ref: "MH66-17" },
       { cct: 6500, ref: "MH66-16" },
     ],
-    // Applique LED Aquarium (boîte en verre, panneau opale allumé, un V vers le bas) : couloir d'hôtel, allée de résidence fermée la nuit.
+    // Applique LED Aquarium (boîte en verre, panneau opale allumé, un V en haut et un V en bas) : couloir d'hôtel, allée de résidence fermée la nuit.
     scenes: {
       interieur: { 3000: "/catalogue/scenes/led-mh66-17-interieur-3000.webp", 6500: "/catalogue/scenes/led-mh66-17-interieur-6500.webp" },
       exterieur: { 3000: "/catalogue/scenes/led-mh66-17-exterieur-3000.webp", 6500: "/catalogue/scenes/led-mh66-17-exterieur-6500.webp" },
