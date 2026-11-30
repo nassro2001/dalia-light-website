@@ -297,6 +297,28 @@ export const sceneImages: Record<string, string | string[]> = {
   "M6837": "/catalogue/scenes/cr-m6837.webp", // Applique cristal Spirale dorée
   "M6838": "/catalogue/scenes/cr-m6838.webp", // Applique cristal Arceau doré
   "MH73-4": "/catalogue/scenes/cr-mh73-4.webp", // Applique cristal Grappes de perles
+  // Appliques portail : mises en scène IA en extérieur (ampoule changeable, montrée en blanc chaud).
+  "123/2": "/catalogue/scenes/portail-123-2-exterieur.webp", // Applique portail Bipolaire blanche
+  "124/2": "/catalogue/scenes/portail-124-2-exterieur.webp", // Applique portail Bipolaire arrondie
+  "1414": "/catalogue/scenes/portail-1414-exterieur.webp", // Applique portail Double colonne striée
+  "2027/BG": "/catalogue/scenes/portail-2027-bg-exterieur.webp", // Applique portail Lanterne évasée bronze
+  "2514/GR": "/catalogue/scenes/portail-2514-gr-exterieur.webp", // Applique portail Cylindre rayé gris
+  "2522BG": "/catalogue/scenes/portail-2522bg-exterieur.webp", // Applique portail Cage double bronze patiné
+  "8048/1ASL": "/catalogue/scenes/portail-8048-1asl-exterieur.webp", // Applique portail Cage simple alu
+  "8048/1RAB": "/catalogue/scenes/portail-8048-1rab-exterieur.webp", // Applique portail Cage simple rouille
+  "8048/2ASL": "/catalogue/scenes/portail-8048-2asl-exterieur.webp", // Applique portail Cage double alu
+  "8048/2BG": "/catalogue/scenes/portail-8048-2bg-exterieur.webp", // Applique portail Cage double bronze
+  "8048/2RAB": "/catalogue/scenes/portail-8048-2rab-exterieur.webp", // Applique portail Cage double rouille
+  "8050/1RAB": "/catalogue/scenes/portail-8050-1rab-exterieur.webp", // Applique portail Phare simple rouille
+  "8050/2ASL": "/catalogue/scenes/portail-8050-2asl-exterieur.webp", // Applique portail Phare double alu
+  "8050/2GY": "/catalogue/scenes/portail-8050-2gy-exterieur.webp", // Applique portail Phare double gris
+  "8050/2RAB": "/catalogue/scenes/portail-8050-2rab-exterieur.webp", // Applique portail Phare double rouille
+  "8050/ASL": "/catalogue/scenes/portail-8050-asl-exterieur.webp", // Applique portail Cage simple alu large
+  "A004/2SL": "/catalogue/scenes/portail-a004-2sl-exterieur.webp", // Applique portail Dôme double gris
+  "A004/2WH": "/catalogue/scenes/portail-a004-2wh-exterieur.webp", // Applique portail Dôme double blanc
+  "A007/2": "/catalogue/scenes/portail-a007-2-exterieur.webp", // Applique portail Tube double rouille
+  "MH44-3": "/catalogue/scenes/portail-mh44-3-exterieur.webp", // Applique portail Cône opale sable
+  "R001-108 GRIS": "/catalogue/scenes/portail-r001-108-gris-exterieur.webp", // Applique portail Cylindre strié gris
 };
 
 /** Marque d'une photo entière de l'ERP (voir photo-kind.ts) : elle remplit son cadre. */
