@@ -390,6 +390,10 @@ export const webNames: Record<string, string> = {
   "MH66-13": "Applique LED Réglette",
   "MH66-13/1": "Applique LED Cornet",
   "MH66-14/2": "Applique LED Cornet double",
+  "MH66-17": "Applique LED Aquarium",
+  "MH66-16": "Applique LED Aquarium",
+  "MH66-22/WW": "Applique LED Écusson blanc",
+  "MH66-24/WW": "Applique LED Écusson noir",
   "MH62-20/7W": "Applique LED Navette petit modèle",
   "MH62-21/7W": "Applique LED Lingot petit modèle",
 

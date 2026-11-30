@@ -484,6 +484,33 @@ export const lightGroups: LightGroup[] = [
     },
   },
   {
+    lights: [
+      { cct: 3000, ref: "MH66-17" },
+      { cct: 6500, ref: "MH66-16" },
+    ],
+    // Applique LED Aquarium (boîte en verre, panneau opale allumé, un V vers le bas) : couloir d'hôtel, allée de résidence fermée la nuit.
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/led-mh66-17-interieur-3000.webp", 6500: "/catalogue/scenes/led-mh66-17-interieur-6500.webp" },
+      exterieur: { 3000: "/catalogue/scenes/led-mh66-17-exterieur-3000.webp", 6500: "/catalogue/scenes/led-mh66-17-exterieur-6500.webp" },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH66-22/WW" }],
+    // Applique LED Écusson blanc (face opale allumée, LED en bas en V) : chambre d'ado, terrasse de café au crépuscule.
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/led-mh66-22-ww-interieur-3000.webp" },
+      exterieur: { 3000: "/catalogue/scenes/led-mh66-22-ww-exterieur-3000.webp" },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH66-24/WW" }],
+    // Applique LED Écusson noir (face opale allumée, LED en bas en V) : studio photo, façade en bois brûlé la nuit.
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/led-mh66-24-ww-interieur-3000.webp" },
+      exterieur: { 3000: "/catalogue/scenes/led-mh66-24-ww-exterieur-3000.webp" },
+    },
+  },
+  {
     lights: [{ cct: 3000, ref: "MH62-20/7W" }],
     // Applique LED Navette petit modèle (face allumée + faisceaux haut et bas) : chambre d'enfant, pergola avec hamac au crépuscule.
     scenes: {
