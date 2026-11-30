@@ -38,34 +38,84 @@ type Props = {
   onZoom: () => void;
 };
 
-/** Interrupteur mural dessiné : la bascule s'enfonce, le voyant s'allume de la couleur de la lumière. */
-function WallSwitch({ on, onToggle, label, glowColor }: { on: boolean; onToggle: () => void; label: string; glowColor?: string }) {
+const HEX = "50,4 90,27 90,73 50,96 10,73 10,27";
+
+/**
+ * Interrupteur géométrique : un hexagone qui pivote d'un cran à chaque clic, une onde hexagonale de la couleur de la
+ * lumière qui s'élargit, et trois losanges dessous pour les trois teintes (celui de la teinte allumée brille).
+ */
+function WallSwitch({
+  on,
+  onToggle,
+  label,
+  colors,
+  active,
+}: {
+  on: boolean;
+  onToggle: () => void;
+  label: string;
+  colors: string[];
+  active: number;
+}) {
+  const [clicks, setClicks] = useState(0);
+  const color = colors[active] ?? "#ffb054";
+  const press = () => {
+    setClicks((n) => n + 1);
+    onToggle();
+  };
+
   return (
     <div>
       <p className="text-sm font-semibold">Interrupteur</p>
       <div className="mt-3 flex items-center gap-4">
-        <button
-          type="button"
-          role="switch"
-          aria-checked={on}
-          aria-label={on ? "Éteindre l'applique" : "Allumer l'applique"}
-          onClick={onToggle}
-          className="wall-switch group relative flex size-16 cursor-pointer items-center justify-center rounded-lg border border-line-strong bg-[#f4f1ea] shadow-[0_2px_6px_rgba(0,0,0,0.35)] transition-transform active:scale-95"
-        >
-          <span
-            data-on={on}
-            className="wall-switch-rocker relative flex h-11 w-9 items-start justify-center rounded-md border border-black/10 bg-white pt-1.5 shadow-[inset_0_-3px_0_rgba(0,0,0,0.08)]"
+        <div className="flex flex-col items-center gap-2">
+          <button
+            type="button"
+            role="switch"
+            aria-checked={on}
+            aria-label={on ? "Éteindre l'applique" : "Allumer l'applique"}
+            onClick={press}
+            className="hex-switch relative size-[88px] cursor-pointer" data-on={on}
+            style={{ "--hex": color } as React.CSSProperties}
           >
-            <span
-              aria-hidden="true"
-              className="block size-1.5 rounded-full transition-all duration-300"
-              style={{
-                background: on ? (glowColor ?? "#ffb054") : "#c9c4b8",
-                boxShadow: on ? `0 0 8px 2px ${glowColor ?? "#ffb054"}` : "none",
-              }}
-            />
-          </span>
-        </button>
+            {clicks > 0 && on && <span key={clicks} aria-hidden="true" className="hex-ripple pointer-events-none absolute inset-0" />}
+            <svg viewBox="0 0 100 100" aria-hidden="true" className="hex-body relative size-full" style={{ transform: `rotate(${clicks * 60}deg)` }}>
+              <defs>
+                <radialGradient id="hex-core">
+                  <stop offset="0%" stopColor="#fff" />
+                  <stop offset="55%" stopColor={color} />
+                  <stop offset="100%" stopColor={color} stopOpacity="0" />
+                </radialGradient>
+              </defs>
+              <linearGradient id="hex-metal" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stopColor="#4a443b" />
+                <stop offset="50%" stopColor="#2b2722" />
+                <stop offset="100%" stopColor="#3a352e" />
+              </linearGradient>
+              <polygon points={HEX} fill="url(#hex-metal)" className="hex-plate" />
+              <polygon points={HEX} transform="translate(50 50) scale(0.72) translate(-50 -50)" className="hex-inner" data-on={on} />
+              <circle cx="50" cy="50" r="24" fill="url(#hex-core)" className="hex-core" data-on={on} />
+            </svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true" className="hex-icon pointer-events-none absolute left-1/2 top-1/2 size-6 -translate-x-1/2 -translate-y-1/2" data-on={on}>
+              <path d="M12 3v8" />
+              <path d="M7.05 6.4a7 7 0 1 0 9.9 0" />
+            </svg>
+          </button>
+          <div className="flex gap-1.5" aria-hidden="true">
+            {colors.map((c, i) => (
+              <span
+                key={i}
+                className="block size-2 rotate-45 transition-all duration-500"
+                style={{
+                  background: on && i === active ? c : "transparent",
+                  border: `1px solid ${c}`,
+                  boxShadow: on && i === active ? `0 0 8px 2px ${c}` : "none",
+                  opacity: on && i === active ? 1 : 0.45,
+                }}
+              />
+            ))}
+          </div>
+        </div>
         <span aria-live="polite" className="text-sm text-fg-2">
           {label}
         </span>
@@ -162,7 +212,8 @@ export function LightSceneViewer({ name, lights, index, decor, onIndexChange, on
             on={isOn}
             onToggle={toggle}
             label={isOn && option ? `Allumée, ${cctLabel(option.cct)} ${cctHint(option.cct)}` : "Éteinte"}
-            glowColor={option ? glow[option.cct] : undefined}
+            colors={lights.options.map((o) => glow[o.cct])}
+            active={index}
           />
         )}
         {lights.options.length > 1 && (
