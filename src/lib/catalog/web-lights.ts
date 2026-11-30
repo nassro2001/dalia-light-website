@@ -860,6 +860,15 @@ export const lightGroups: LightGroup[] = [
     off: { interieur: "/catalogue/scenes/led-mh82-9-interieur-eteinte.webp" },
   },
   {
+    // Applique lavabo Réglette à interrupteur Ingelec (ampoule changeable, montrée en blanc chaud) : petite salle d'eau, intérieur seulement.
+    lights: [{ cct: 3000, ref: "ING7542" }],
+    bulb: true,
+    lighting: "Ampoule changeable, blanc ou jaune",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/lavabo-ing7542-interieur.webp" },
+    },
+  },
+  {
     lights: [{ cct: 3000, ref: "R7003-2BK" }],
     bulb: true,
     // Applique LED Totem noir (ampoule changeable, montrée en blanc chaud) : façade de villa moderne la nuit, extérieur seulement.

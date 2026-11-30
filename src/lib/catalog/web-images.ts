@@ -323,7 +323,6 @@ export const sceneImages: Record<string, string | string[]> = {
   "75-071": "/catalogue/scenes/portail-75-071-exterieur.webp", // Applique portail Tulipe inox
   "75-073": "/catalogue/scenes/portail-75-073-exterieur.webp", // Applique portail Lanterne inox à anneaux
   // Appliques lavabo : mises en scène IA (salle de bain).
-  "ING7542": "/catalogue/scenes/lavabo-ing7542-interieur.webp", // Applique lavabo Réglette à interrupteur (ampoule changeable, blanc chaud)
   "TST1050203990": "/catalogue/scenes/lavabo-tst1050203990-interieur.webp", // Applique lavabo Barre opale chromée (4000K)
 };
 

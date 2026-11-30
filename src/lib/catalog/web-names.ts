@@ -450,7 +450,7 @@ export const webNames: Record<string, string> = {
   "75-073": "Applique portail Lanterne inox à anneaux",
 
   // APPLIQUE LAVABO
-  "ING7542": "Applique lavabo Réglette à interrupteur",
+  "ING7542": "Applique lavabo Réglette à interrupteur Ingelec",
   "TST1050203990": "Applique lavabo Barre opale chromée",
   "MH62-20/7W": "Applique LED Navette petit modèle",
   "MH62-21/7W": "Applique LED Lingot petit modèle",
