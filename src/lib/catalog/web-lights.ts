@@ -700,6 +700,54 @@ export const lightGroups: LightGroup[] = [
     off: { interieur: "/catalogue/scenes/led-mh76-9-interieur-eteinte.webp" },
   },
   {
+    lights: [
+      { cct: 3000, ref: "MH82-1" },
+      { cct: 4000, ref: "MH82-1" },
+      { cct: 6500, ref: "MH82-1" },
+    ],
+    // Applique LED Double spot bois laiton (3 couleurs, interrupteur) : au-dessus d'un bureau, intérieur seulement.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/led-mh82-1-interieur-3000.webp",
+        4000: "/catalogue/scenes/led-mh82-1-interieur-4000.webp",
+        6500: "/catalogue/scenes/led-mh82-1-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/led-mh82-1-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH82-10" },
+      { cct: 4000, ref: "MH82-10" },
+      { cct: 6500, ref: "MH82-10" },
+    ],
+    // Applique LED Réglette miroir noire (3 couleurs, interrupteur) : au-dessus du miroir des toilettes, intérieur seulement.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/led-mh82-10-interieur-3000.webp",
+        4000: "/catalogue/scenes/led-mh82-10-interieur-4000.webp",
+        6500: "/catalogue/scenes/led-mh82-10-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/led-mh82-10-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH82-11" },
+      { cct: 4000, ref: "MH82-11" },
+      { cct: 6500, ref: "MH82-11" },
+    ],
+    // Applique LED Réglette miroir chromée (3 couleurs, interrupteur) : au-dessus d'un tableau dans un bureau, intérieur seulement.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/led-mh82-11-interieur-3000.webp",
+        4000: "/catalogue/scenes/led-mh82-11-interieur-4000.webp",
+        6500: "/catalogue/scenes/led-mh82-11-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/led-mh82-11-interieur-eteinte.webp" },
+  },
+  {
     lights: [{ cct: 3000, ref: "MH62-20/7W" }],
     // Applique LED Navette petit modèle (face allumée + faisceaux haut et bas) : chambre d'enfant, pergola avec hamac au crépuscule.
     scenes: {
