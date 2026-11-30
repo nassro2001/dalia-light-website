@@ -860,6 +860,30 @@ export const lightGroups: LightGroup[] = [
     off: { interieur: "/catalogue/scenes/led-mh82-9-interieur-eteinte.webp" },
   },
   {
+    lights: [{ cct: 3000, ref: "R7003-2BK" }],
+    bulb: true,
+    // Applique LED Totem noir (ampoule changeable, montrée en blanc chaud) : façade de villa moderne la nuit, extérieur seulement.
+    scenes: {
+      exterieur: { 3000: "/catalogue/scenes/led-r7003-2bk-exterieur-3000.webp" },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "R7003-2GY" }],
+    bulb: true,
+    // Applique LED Totem gris (ampoule changeable, montrée en blanc chaud) : cour en gravier avec oliviers au crépuscule, extérieur seulement.
+    scenes: {
+      exterieur: { 3000: "/catalogue/scenes/led-r7003-2gy-exterieur-3000.webp" },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "R7004GY" }],
+    bulb: true,
+    // Applique LED Totem croisé gris (ampoule changeable, montrée en blanc chaud) : maison coloniale à volets la nuit, extérieur seulement.
+    scenes: {
+      exterieur: { 3000: "/catalogue/scenes/led-r7004gy-exterieur-3000.webp" },
+    },
+  },
+  {
     lights: [{ cct: 3000, ref: "MH62-20/7W" }],
     // Applique LED Navette petit modèle (face allumée + faisceaux haut et bas) : chambre d'enfant, pergola avec hamac au crépuscule.
     scenes: {

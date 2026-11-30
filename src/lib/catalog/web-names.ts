@@ -419,6 +419,9 @@ export const webNames: Record<string, string> = {
   "MH82-5": "Applique LED Double spot bronze halo",
   "MH82-7": "Applique LED Réglette miroir blanche",
   "MH82-9": "Applique LED Réglette miroir noire grand modèle",
+  "R7003-2BK": "Applique LED Totem noir",
+  "R7003-2GY": "Applique LED Totem gris",
+  "R7004GY": "Applique LED Totem croisé gris",
   "MH62-20/7W": "Applique LED Navette petit modèle",
   "MH62-21/7W": "Applique LED Lingot petit modèle",
 
