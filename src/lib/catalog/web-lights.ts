@@ -636,6 +636,70 @@ export const lightGroups: LightGroup[] = [
     off: { interieur: "/catalogue/scenes/led-mh76-6-interieur-eteinte.webp" },
   },
   {
+    lights: [
+      { cct: 3000, ref: "MH76-13" },
+      { cct: 4000, ref: "MH76-13" },
+      { cct: 6500, ref: "MH76-13" },
+    ],
+    // Applique LED Ellipse laiton (3 couleurs, interrupteur) : salon avec canapé bouclé, intérieur seulement.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/led-mh76-13-interieur-3000.webp",
+        4000: "/catalogue/scenes/led-mh76-13-interieur-4000.webp",
+        6500: "/catalogue/scenes/led-mh76-13-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/led-mh76-13-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH76-7" },
+      { cct: 4000, ref: "MH76-7" },
+      { cct: 6500, ref: "MH76-7" },
+    ],
+    // Applique LED Pilule laiton (3 couleurs, interrupteur) : couloir d'appartement, intérieur seulement.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/led-mh76-7-interieur-3000.webp",
+        4000: "/catalogue/scenes/led-mh76-7-interieur-4000.webp",
+        6500: "/catalogue/scenes/led-mh76-7-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/led-mh76-7-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH76-8" },
+      { cct: 4000, ref: "MH76-8" },
+      { cct: 6500, ref: "MH76-8" },
+    ],
+    // Applique LED Trombone laiton (3 couleurs, interrupteur) : salle de bain au mur vert sauge, intérieur seulement.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/led-mh76-8-interieur-3000.webp",
+        4000: "/catalogue/scenes/led-mh76-8-interieur-4000.webp",
+        6500: "/catalogue/scenes/led-mh76-8-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/led-mh76-8-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH76-9" },
+      { cct: 4000, ref: "MH76-9" },
+      { cct: 6500, ref: "MH76-9" },
+    ],
+    // Applique LED Feuille laiton (3 couleurs, interrupteur) : bureau au mur bleu nuit, intérieur seulement.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/led-mh76-9-interieur-3000.webp",
+        4000: "/catalogue/scenes/led-mh76-9-interieur-4000.webp",
+        6500: "/catalogue/scenes/led-mh76-9-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/led-mh76-9-interieur-eteinte.webp" },
+  },
+  {
     lights: [{ cct: 3000, ref: "MH62-20/7W" }],
     // Applique LED Navette petit modèle (face allumée + faisceaux haut et bas) : chambre d'enfant, pergola avec hamac au crépuscule.
     scenes: {
