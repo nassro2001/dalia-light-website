@@ -511,6 +511,25 @@ export const lightGroups: LightGroup[] = [
     },
   },
   {
+    lights: [
+      { cct: 3000, ref: "MH66-26" },
+      { cct: 6500, ref: "MH66-25" },
+    ],
+    // Applique LED Éprouvette (petit cylindre en verre ~15 cm, tube opale, un V en haut et un V en bas) : salle de bain d'enfant, porte-fenêtre de villa la nuit.
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/led-mh66-26-interieur-3000.webp", 6500: "/catalogue/scenes/led-mh66-26-interieur-6500.webp" },
+      exterieur: { 3000: "/catalogue/scenes/led-mh66-26-exterieur-3000.webp", 6500: "/catalogue/scenes/led-mh66-26-exterieur-6500.webp" },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH76-1" }],
+    // Applique LED Baguette ovale (réglette opale sur ovale en bois foncé) : chambre parentale, terrasse de maison de plage à Assinie au crépuscule.
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/led-mh76-1-interieur-3000.webp" },
+      exterieur: { 3000: "/catalogue/scenes/led-mh76-1-exterieur-3000.webp" },
+    },
+  },
+  {
     lights: [{ cct: 3000, ref: "MH62-20/7W" }],
     // Applique LED Navette petit modèle (face allumée + faisceaux haut et bas) : chambre d'enfant, pergola avec hamac au crépuscule.
     scenes: {
