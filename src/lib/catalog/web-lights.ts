@@ -572,6 +572,70 @@ export const lightGroups: LightGroup[] = [
     off: { interieur: "/catalogue/scenes/led-mh76-15-interieur-eteinte.webp" },
   },
   {
+    lights: [
+      { cct: 3000, ref: "MH76-3" },
+      { cct: 4000, ref: "MH76-3" },
+      { cct: 6500, ref: "MH76-3" },
+    ],
+    // Applique LED Anneau liseuse noir (3 couleurs, interrupteur) : chambre d'hôtel, intérieur seulement.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/led-mh76-3-interieur-3000.webp",
+        4000: "/catalogue/scenes/led-mh76-3-interieur-4000.webp",
+        6500: "/catalogue/scenes/led-mh76-3-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/led-mh76-3-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH76-4" },
+      { cct: 4000, ref: "MH76-4" },
+      { cct: 6500, ref: "MH76-4" },
+    ],
+    // Applique LED Cercle liseuse noir (3 couleurs, interrupteur) : coin lecture, intérieur seulement.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/led-mh76-4-interieur-3000.webp",
+        4000: "/catalogue/scenes/led-mh76-4-interieur-4000.webp",
+        6500: "/catalogue/scenes/led-mh76-4-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/led-mh76-4-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH76-5" },
+      { cct: 4000, ref: "MH76-5" },
+      { cct: 6500, ref: "MH76-5" },
+    ],
+    // Applique LED Ruban laiton (3 couleurs, interrupteur) : salle à manger au mur vert, intérieur seulement.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/led-mh76-5-interieur-3000.webp",
+        4000: "/catalogue/scenes/led-mh76-5-interieur-4000.webp",
+        6500: "/catalogue/scenes/led-mh76-5-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/led-mh76-5-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH76-6" },
+      { cct: 4000, ref: "MH76-6" },
+      { cct: 6500, ref: "MH76-6" },
+    ],
+    // Applique LED Trombone noir (3 couleurs, interrupteur) : coiffeuse avec miroir rond, intérieur seulement.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/led-mh76-6-interieur-3000.webp",
+        4000: "/catalogue/scenes/led-mh76-6-interieur-4000.webp",
+        6500: "/catalogue/scenes/led-mh76-6-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/led-mh76-6-interieur-eteinte.webp" },
+  },
+  {
     lights: [{ cct: 3000, ref: "MH62-20/7W" }],
     // Applique LED Navette petit modèle (face allumée + faisceaux haut et bas) : chambre d'enfant, pergola avec hamac au crépuscule.
     scenes: {
