@@ -415,6 +415,10 @@ export const webNames: Record<string, string> = {
   "MH82-12": "Applique LED Réglette miroir chromée petit modèle",
   "MH82-14": "Applique LED Réglette tableau alu",
   "MH82-3": "Applique LED Double spot chêne noir",
+  "MH82-4": "Applique LED Triple spot chêne noir",
+  "MH82-5": "Applique LED Double spot bronze halo",
+  "MH82-7": "Applique LED Réglette miroir blanche",
+  "MH82-9": "Applique LED Réglette miroir noire grand modèle",
   "MH62-20/7W": "Applique LED Navette petit modèle",
   "MH62-21/7W": "Applique LED Lingot petit modèle",
 

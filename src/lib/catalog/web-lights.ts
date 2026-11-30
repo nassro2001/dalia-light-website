@@ -796,6 +796,70 @@ export const lightGroups: LightGroup[] = [
     off: { interieur: "/catalogue/scenes/led-mh82-3-interieur-eteinte.webp" },
   },
   {
+    lights: [
+      { cct: 3000, ref: "MH82-4" },
+      { cct: 4000, ref: "MH82-4" },
+      { cct: 6500, ref: "MH82-4" },
+    ],
+    // Applique LED Triple spot chêne noir (3 couleurs, interrupteur) : plan de travail de cuisine, intérieur seulement.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/led-mh82-4-interieur-3000.webp",
+        4000: "/catalogue/scenes/led-mh82-4-interieur-4000.webp",
+        6500: "/catalogue/scenes/led-mh82-4-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/led-mh82-4-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH82-5" },
+      { cct: 4000, ref: "MH82-5" },
+      { cct: 6500, ref: "MH82-5" },
+    ],
+    // Applique LED Double spot bronze halo (3 couleurs, interrupteur) : tête de lit, intérieur seulement.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/led-mh82-5-interieur-3000.webp",
+        4000: "/catalogue/scenes/led-mh82-5-interieur-4000.webp",
+        6500: "/catalogue/scenes/led-mh82-5-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/led-mh82-5-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH82-7" },
+      { cct: 4000, ref: "MH82-7" },
+      { cct: 6500, ref: "MH82-7" },
+    ],
+    // Applique LED Réglette miroir blanche (3 couleurs, interrupteur) : salle de bain carrelée blanche, intérieur seulement.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/led-mh82-7-interieur-3000.webp",
+        4000: "/catalogue/scenes/led-mh82-7-interieur-4000.webp",
+        6500: "/catalogue/scenes/led-mh82-7-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/led-mh82-7-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH82-9" },
+      { cct: 4000, ref: "MH82-9" },
+      { cct: 6500, ref: "MH82-9" },
+    ],
+    // Applique LED Réglette miroir noire grand modèle (3 couleurs, interrupteur) : miroir d'entrée, intérieur seulement.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/led-mh82-9-interieur-3000.webp",
+        4000: "/catalogue/scenes/led-mh82-9-interieur-4000.webp",
+        6500: "/catalogue/scenes/led-mh82-9-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/led-mh82-9-interieur-eteinte.webp" },
+  },
+  {
     lights: [{ cct: 3000, ref: "MH62-20/7W" }],
     // Applique LED Navette petit modèle (face allumée + faisceaux haut et bas) : chambre d'enfant, pergola avec hamac au crépuscule.
     scenes: {
