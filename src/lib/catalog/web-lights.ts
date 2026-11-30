@@ -27,6 +27,8 @@ export type LightGroup = {
   bulb?: boolean;
   /** Texte de la ligne Éclairage de la fiche, quand la teinte seule ne suffit pas (ampoule changeable, orientable…). */
   lighting?: string;
+  /** Applique 3 couleurs (une seule référence) : la scène éteinte par décor, pour l'interrupteur de la fiche. */
+  off?: Partial<Record<Decor, string>>;
 };
 
 export const lightGroups: LightGroup[] = [
@@ -550,6 +552,23 @@ export const lightGroups: LightGroup[] = [
     scenes: {
       interieur: { 3000: "/catalogue/scenes/led-mh76-11-interieur-3000.webp" },
     },
+  },
+  {
+    // Une seule référence, trois teintes : la fiche montre un interrupteur (éteinte → 3000K → éteinte → 4000K → …).
+    lights: [
+      { cct: 3000, ref: "MH76-15" },
+      { cct: 4000, ref: "MH76-15" },
+      { cct: 6500, ref: "MH76-15" },
+    ],
+    // Applique LED Anneau liseuse laiton (anneau ovale + liseuse orientable) : chambre à côté du lit, intérieur seulement.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/led-mh76-15-interieur-3000.webp",
+        4000: "/catalogue/scenes/led-mh76-15-interieur-4000.webp",
+        6500: "/catalogue/scenes/led-mh76-15-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/led-mh76-15-interieur-eteinte.webp" },
   },
   {
     lights: [{ cct: 3000, ref: "MH62-20/7W" }],

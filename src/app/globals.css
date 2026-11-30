@@ -466,3 +466,18 @@ html:has(dialog[open]) {
 @media (prefers-reduced-motion: reduce) {
   .light-swap { animation: none; opacity: 0; }
 }
+
+/* Applique 3 couleurs : interrupteur mural de la fiche (LightSceneViewer). La bascule bascule en 3D au clic. */
+.wall-switch { perspective: 220px; }
+.wall-switch-rocker {
+  transform: rotateX(14deg);
+  transform-origin: 50% 50%;
+  transition: transform 160ms cubic-bezier(.3, 1.6, .5, 1), box-shadow 160ms ease-out;
+}
+.wall-switch-rocker[data-on="true"] {
+  transform: rotateX(-14deg);
+  box-shadow: inset 0 3px 0 rgba(0, 0, 0, 0.08);
+}
+@media (prefers-reduced-motion: reduce) {
+  .wall-switch-rocker { transition: none; }
+}

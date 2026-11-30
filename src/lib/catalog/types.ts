@@ -55,6 +55,8 @@ export type ProductLights = {
   bulb?: boolean;
   /** Texte de la ligne Éclairage, s'il remplace la teinte (web-lights.ts). */
   lighting?: string;
+  /** Applique 3 couleurs : la scène éteinte, par décor. La fiche montre alors un interrupteur qui part de l'état éteint. */
+  off?: Partial<Record<Decor, string>>;
 };
 
 export type Showroom = {

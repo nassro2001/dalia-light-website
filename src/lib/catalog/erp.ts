@@ -100,6 +100,7 @@ function toProduct(p: ErpProduct): Product {
           scenes: group.scenes,
           bulb: group.bulb,
           lighting: group.lighting,
+          off: group.off,
         }
       : undefined,
   };
