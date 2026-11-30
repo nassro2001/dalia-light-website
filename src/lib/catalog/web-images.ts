@@ -319,6 +319,9 @@ export const sceneImages: Record<string, string | string[]> = {
   "A007/2": "/catalogue/scenes/portail-a007-2-exterieur.webp", // Applique portail Tube double rouille
   "MH44-3": "/catalogue/scenes/portail-mh44-3-exterieur.webp", // Applique portail Cône opale sable
   "R001-108 GRIS": "/catalogue/scenes/portail-r001-108-gris-exterieur.webp", // Applique portail Cylindre strié gris
+  "75-069": "/catalogue/scenes/portail-75-069-exterieur.webp", // Applique portail Lanterne laiton
+  "75-071": "/catalogue/scenes/portail-75-071-exterieur.webp", // Applique portail Tulipe inox
+  "75-073": "/catalogue/scenes/portail-75-073-exterieur.webp", // Applique portail Lanterne inox à anneaux
 };
 
 /** Marque d'une photo entière de l'ERP (voir photo-kind.ts) : elle remplit son cadre. */

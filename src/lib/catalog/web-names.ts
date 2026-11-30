@@ -445,6 +445,9 @@ export const webNames: Record<string, string> = {
   "A007/2": "Applique portail Tube double rouille",
   "MH44-3": "Applique portail Cône opale sable",
   "R001-108 GRIS": "Applique portail Cylindre strié gris",
+  "75-069": "Applique portail Lanterne laiton",
+  "75-071": "Applique portail Tulipe inox",
+  "75-073": "Applique portail Lanterne inox à anneaux",
   "MH62-20/7W": "Applique LED Navette petit modèle",
   "MH62-21/7W": "Applique LED Lingot petit modèle",
 
