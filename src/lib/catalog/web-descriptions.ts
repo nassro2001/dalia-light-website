@@ -5,6 +5,9 @@
 const etanche = (douille: string, forme: string) =>
   `Globe étanche ${forme}, pour douche, salle de bain ou extérieur. Ampoule changeable, douille ${douille}.`;
 
+const verre = (forme: string) =>
+  `Plafonnier en verre décoré, forme ${forme}, pour chambre, couloir, cuisine ou salon. Ampoule changeable, douille E27.`;
+
 export const webDescriptions: Record<string, string> = {
   // GLOBE 1 AMPOULE (étanches)
   "11-262": etanche("B22", "ovale avec grille de protection"),
@@ -16,4 +19,20 @@ export const webDescriptions: Record<string, string> = {
   // Même globe, seule la douille change.
   "7201V": etanche("B22", "rond en verre") + " Existe aussi en douille E27 (réf. 7221V).",
   "7221V": etanche("E27", "rond en verre") + " Existe aussi en douille B22 (réf. 7201V).",
+  // GLOBE 1 AMPOULE (verre)
+  "3002/200x200": verre("carré"),
+  "4001/250x250": verre("carré"),
+  "4004/250x250": verre("carré"),
+  "4007/250x250": verre("carré"),
+  "4011/250x250": verre("carré"),
+  "FX3325/250x250": verre("carré"),
+  "FX4005/250x250": verre("carré"),
+  "FX4012/250x250": verre("carré"),
+  "3001/9": verre("rond"),
+  "3002/9": verre("rond"),
+  "3003/9": verre("rond"),
+  "3004/9": verre("rond"),
+  "3005/9": verre("rond"),
+  "3005/9-1": verre("rond"),
+  "3006/9": verre("rond"),
 };
