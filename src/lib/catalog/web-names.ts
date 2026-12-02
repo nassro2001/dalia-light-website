@@ -452,6 +452,15 @@ export const webNames: Record<string, string> = {
   // APPLIQUE LAVABO
   "ING7542": "Applique lavabo Réglette à interrupteur Ingelec",
   "TST1050203990": "Applique lavabo Barre opale chromée",
+
+  // GLOBE 1 AMPOULE (étanches)
+  "11-262": "Globe étanche ovale à grille B22",
+  "7101/04A": "Globe étanche rond B22",
+  "7121/03A": "Globe étanche rond diamant E27",
+  "582301290": "Globe étanche carré B22",
+  "7100/04A": "Globe étanche ovale B22",
+  "7201V": "Globe étanche rond verre B22",
+  "7221V": "Globe étanche rond verre E27",
   "MH62-20/7W": "Applique LED Navette petit modèle",
   "MH62-21/7W": "Applique LED Lingot petit modèle",
 

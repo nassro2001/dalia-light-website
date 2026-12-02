@@ -909,6 +909,76 @@ export const lightGroups: LightGroup[] = [
       exterieur: { 3000: "/catalogue/scenes/led-mh62-21-7w-exterieur-3000.webp" },
     },
   },
+  {
+    // Globe étanche ovale à grille, douille B22 (ampoule changeable, montrée en blanc chaud) : douche, extérieur.
+    lights: [{ cct: 3000, ref: "11-262" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe-11-262-interieur.webp" },
+      exterieur: { 3000: "/catalogue/scenes/globe-11-262-exterieur.webp" },
+    },
+  },
+  {
+    // Globe étanche rond LINA, douille B22 (ampoule changeable, montrée en blanc chaud) : douche, extérieur.
+    lights: [{ cct: 3000, ref: "7101/04A" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe-7101-04a-interieur.webp" },
+      exterieur: { 3000: "/catalogue/scenes/globe-7101-04a-exterieur.webp" },
+    },
+  },
+  {
+    // Globe étanche rond diamant, douille E27 (ampoule changeable, montrée en blanc chaud) : douche, extérieur.
+    lights: [{ cct: 3000, ref: "7121/03A" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe-7121-03a-interieur.webp" },
+      exterieur: { 3000: "/catalogue/scenes/globe-7121-03a-exterieur.webp" },
+    },
+  },
+  {
+    // Globe étanche carré, douille B22 (ampoule changeable, montrée en blanc chaud) : douche, extérieur.
+    lights: [{ cct: 3000, ref: "582301290" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe-582301290-interieur.webp" },
+      exterieur: { 3000: "/catalogue/scenes/globe-582301290-exterieur.webp" },
+    },
+  },
+  {
+    // Globe étanche ovale LINA, douille B22 (ampoule changeable, montrée en blanc chaud) : douche, extérieur.
+    lights: [{ cct: 3000, ref: "7100/04A" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe-7100-04a-interieur.webp" },
+      exterieur: { 3000: "/catalogue/scenes/globe-7100-04a-exterieur.webp" },
+    },
+  },
+  {
+    // Globe étanche rond en verre, douille E27 (ampoule changeable, montrée en blanc chaud) : douche, extérieur.
+    lights: [{ cct: 3000, ref: "7221V" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe-7221v-interieur.webp" },
+      exterieur: { 3000: "/catalogue/scenes/globe-7221v-exterieur.webp" },
+    },
+  },
+  {
+    // Globe étanche rond en verre, douille B22 (même globe que 7221V) (ampoule changeable, montrée en blanc chaud) : douche, extérieur.
+    lights: [{ cct: 3000, ref: "7201V" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe-7221v-interieur.webp" },
+      exterieur: { 3000: "/catalogue/scenes/globe-7221v-exterieur.webp" },
+    },
+  },
 ];
 
 const byRef = new Map<string, LightGroup>();
