@@ -461,6 +461,7 @@ export const webNames: Record<string, string> = {
   "7100/04A": "Globe étanche ovale B22",
   "7201V": "Globe étanche rond verre B22",
   "7221V": "Globe étanche rond verre E27",
+  "11-264": "Globe étanche rond noir B22",
   "MH62-20/7W": "Applique LED Navette petit modèle",
   "MH62-21/7W": "Applique LED Lingot petit modèle",
 

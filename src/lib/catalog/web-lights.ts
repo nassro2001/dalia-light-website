@@ -979,6 +979,16 @@ export const lightGroups: LightGroup[] = [
       exterieur: { 3000: "/catalogue/scenes/globe-7221v-exterieur.webp" },
     },
   },
+  {
+    // Globe étanche rond noir, douille B22 (ampoule changeable, montrée en blanc chaud) : douche en marbre noir, mur en bois brûlé.
+    lights: [{ cct: 3000, ref: "11-264" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe-11-264-interieur.webp" },
+      exterieur: { 3000: "/catalogue/scenes/globe-11-264-exterieur.webp" },
+    },
+  },
 ];
 
 const byRef = new Map<string, LightGroup>();
