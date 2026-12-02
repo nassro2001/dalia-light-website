@@ -1214,6 +1214,177 @@ export const lightGroups: LightGroup[] = [
       interieur: { 3000: "/catalogue/scenes/globe-fx3026-9-interieur.webp" },
     },
   },
+  {
+    // Globe en verre 2 ampoules 3325/300x300 (ampoule changeable, montrée en blanc chaud, au plafond) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "3325/300x300" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe2-3325-300x300-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 2 ampoules 3003/300x300 (ampoule changeable, montrée en blanc chaud, au mur) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "3003/300x300" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe2-3003-300x300-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 2 ampoules 4006R/300x300 (ampoule changeable, montrée en blanc chaud, au plafond) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "4006R/300x300" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe2-4006r-300x300-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 2 ampoules 4007/300x300 (ampoule changeable, montrée en blanc chaud, au mur) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "4007/300x300" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe2-4007-300x300-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 2 ampoules 4011/300x300 (ampoule changeable, montrée en blanc chaud, au plafond) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "4011/300x300" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe2-4011-300x300-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 2 ampoules FX4005/300x300 (ampoule changeable, montrée en blanc chaud, au mur) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "FX4005/300x300" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe2-fx4005-300x300-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 2 ampoules 3003/12 (ampoule changeable, montrée en blanc chaud, au plafond) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "3003/12" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe2-3003-12-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 2 ampoules 3005/12 (ampoule changeable, montrée en blanc chaud, au mur) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "3005/12" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe2-3005-12-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 2 ampoules 3005/12-1 (ampoule changeable, montrée en blanc chaud, au plafond) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "3005/12-1" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe2-3005-12-1-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 2 ampoules 3101/12 (ampoule changeable, montrée en blanc chaud, au mur) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "3101/12" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe2-3101-12-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 2 ampoules FX3026/12 (ampoule changeable, montrée en blanc chaud, au plafond) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "FX3026/12" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe2-fx3026-12-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 2 ampoules 3002/12 (ampoule changeable, montrée en blanc chaud, au mur) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "3002/12" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe2-3002-12-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 2 ampoules 3007/12 (ampoule changeable, montrée en blanc chaud, au plafond) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "3007/12" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe2-3007-12-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 2 ampoules 3016/12 (ampoule changeable, montrée en blanc chaud, au mur) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "3016/12" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe2-3016-12-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 2 ampoules 4001/12 (ampoule changeable, montrée en blanc chaud, au plafond) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "4001/12" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe2-4001-12-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 2 ampoules 4011/12 (ampoule changeable, montrée en blanc chaud, au mur) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "4011/12" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe2-4011-12-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 2 ampoules 5002/12 (ampoule changeable, montrée en blanc chaud, au plafond) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "5002/12" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe2-5002-12-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 2 ampoules FX3012/12 (ampoule changeable, montrée en blanc chaud, au mur) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "FX3012/12" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe2-fx3012-12-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 2 ampoules FX3015/12 (ampoule changeable, montrée en blanc chaud, au plafond) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "FX3015/12" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe2-fx3015-12-interieur.webp" },
+    },
+  },
 ];
 
 const byRef = new Map<string, LightGroup>();

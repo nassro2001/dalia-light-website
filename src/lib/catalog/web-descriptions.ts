@@ -8,6 +8,9 @@ const etanche = (douille: string, forme: string) =>
 const verre = (forme: string) =>
   `Plafonnier en verre décoré, forme ${forme}, au plafond ou au mur, pour chambre, couloir, cuisine ou salon. Ampoule changeable, douille E27.`;
 
+const verre2 = (forme: string) =>
+  `Plafonnier en verre décoré à 2 ampoules, forme ${forme}, au plafond ou au mur, pour salon, salle à manger, chambre ou bureau. Ampoules changeables, douille E27.`;
+
 export const webDescriptions: Record<string, string> = {
   // GLOBE 1 AMPOULE (étanches)
   "11-262": etanche("B22", "ovale avec grille de protection"),
@@ -45,4 +48,24 @@ export const webDescriptions: Record<string, string> = {
   "FX3012/9": verre("rond"),
   "FX3015/9": verre("rond"),
   "FX3026/9": verre("rond"),
+  // GLOBE 2 AMPOULES
+  "3325/300x300": verre2("carré"),
+  "3003/300x300": verre2("carré"),
+  "4006R/300x300": verre2("carré"),
+  "4007/300x300": verre2("carré"),
+  "4011/300x300": verre2("carré"),
+  "FX4005/300x300": verre2("carré"),
+  "3003/12": verre2("rond"),
+  "3005/12": verre2("rond"),
+  "3005/12-1": verre2("rond"),
+  "3101/12": verre2("rond"),
+  "FX3026/12": verre2("rond"),
+  "3002/12": verre2("rond"),
+  "3007/12": verre2("rond"),
+  "3016/12": verre2("rond"),
+  "4001/12": verre2("rond"),
+  "4011/12": verre2("rond"),
+  "5002/12": verre2("rond"),
+  "FX3012/12": verre2("rond"),
+  "FX3015/12": verre2("rond"),
 };
