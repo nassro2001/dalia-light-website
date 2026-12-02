@@ -1124,6 +1124,96 @@ export const lightGroups: LightGroup[] = [
       interieur: { 3000: "/catalogue/scenes/globe-3006-9-interieur.webp" },
     },
   },
+  {
+    // Globe en verre 1 ampoule 3007/9 (ampoule changeable, montrée en blanc chaud, au mur) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "3007/9" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe-3007-9-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 1 ampoule 3012/9 (ampoule changeable, montrée en blanc chaud, au plafond) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "3012/9" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe-3012-9-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 1 ampoule 3016/9 (ampoule changeable, montrée en blanc chaud, au mur) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "3016/9" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe-3016-9-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 1 ampoule 3101/9 (ampoule changeable, montrée en blanc chaud, au plafond) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "3101/9" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe-3101-9-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 1 ampoule 4001/9 (ampoule changeable, montrée en blanc chaud, au mur) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "4001/9" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe-4001-9-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 1 ampoule 4011/9 (ampoule changeable, montrée en blanc chaud, au plafond) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "4011/9" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe-4011-9-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 1 ampoule 5002/9 (ampoule changeable, montrée en blanc chaud, au mur) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "5002/9" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe-5002-9-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 1 ampoule FX3012/9 (ampoule changeable, montrée en blanc chaud, au plafond) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "FX3012/9" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe-fx3012-9-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 1 ampoule FX3015/9 (ampoule changeable, montrée en blanc chaud, au mur) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "FX3015/9" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe-fx3015-9-interieur.webp" },
+    },
+  },
+  {
+    // Globe en verre 1 ampoule FX3026/9 (ampoule changeable, montrée en blanc chaud, au plafond) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "FX3026/9" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe-fx3026-9-interieur.webp" },
+    },
+  },
 ];
 
 const byRef = new Map<string, LightGroup>();

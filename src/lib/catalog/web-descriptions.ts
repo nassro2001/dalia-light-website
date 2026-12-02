@@ -6,7 +6,7 @@ const etanche = (douille: string, forme: string) =>
   `Globe étanche ${forme}, pour douche, salle de bain ou extérieur. Ampoule changeable, douille ${douille}.`;
 
 const verre = (forme: string) =>
-  `Plafonnier en verre décoré, forme ${forme}, pour chambre, couloir, cuisine ou salon. Ampoule changeable, douille E27.`;
+  `Plafonnier en verre décoré, forme ${forme}, au plafond ou au mur, pour chambre, couloir, cuisine ou salon. Ampoule changeable, douille E27.`;
 
 export const webDescriptions: Record<string, string> = {
   // GLOBE 1 AMPOULE (étanches)
@@ -35,4 +35,14 @@ export const webDescriptions: Record<string, string> = {
   "3005/9": verre("rond"),
   "3005/9-1": verre("rond"),
   "3006/9": verre("rond"),
+  "3007/9": verre("rond"),
+  "3012/9": verre("rond"),
+  "3016/9": verre("rond"),
+  "3101/9": verre("rond"),
+  "4001/9": verre("rond"),
+  "4011/9": verre("rond"),
+  "5002/9": verre("rond"),
+  "FX3012/9": verre("rond"),
+  "FX3015/9": verre("rond"),
+  "FX3026/9": verre("rond"),
 };
