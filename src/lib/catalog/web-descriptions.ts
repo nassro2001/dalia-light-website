@@ -100,4 +100,5 @@ export const webDescriptions: Record<string, string> = {
   "FX4006/400x400": verre3("carré"),
   "FX3015/16": verre3("rond"),
   "FX3026/16": verre3("rond"),
+  "3007/16": verre3("rond"),
 };

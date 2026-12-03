@@ -1637,6 +1637,15 @@ export const lightGroups: LightGroup[] = [
       interieur: { 3000: "/catalogue/scenes/globe3-fx3026-16-interieur.webp" },
     },
   },
+  {
+    // Globe en verre 3 ampoules 3007/16 (ampoule changeable, montrée en blanc chaud, au plafond) : intérieur seulement.
+    lights: [{ cct: 3000, ref: "3007/16" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    scenes: {
+      interieur: { 3000: "/catalogue/scenes/globe3-3007-16-interieur.webp" },
+    },
+  },
 ];
 
 const byRef = new Map<string, LightGroup>();
