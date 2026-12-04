@@ -101,4 +101,15 @@ export const webDescriptions: Record<string, string> = {
   "FX3015/16": verre3("rond"),
   "FX3026/16": verre3("rond"),
   "3007/16": verre3("rond"),
+  // GLOBE LED
+  "MH66-4BJ": "Globe LED ovale blanc 20W, face opale lisse, à poser au mur ou au plafond : terrasse, balcon, entrée, couloir.",
+  "MH66-4BB": "Globe LED ovale blanc 20W, face opale lisse, à poser au mur ou au plafond : terrasse, balcon, entrée, couloir.",
+  "8003/15WBJ": "Globe LED ovale 15W à cadre blanc, à poser au mur ou au plafond : cour, terrasse, entrée, couloir.",
+  "8003-15WB": "Globe LED ovale 15W à cadre blanc, à poser au mur ou au plafond : cour, terrasse, entrée, couloir.",
+  "MH66-20/WW": "Globe LED mural blanc en forme de tonneau, face opale bombée : terrasse, entrée, couloir.",
+  "MH66-19/WH": "Globe LED mural blanc en forme de tonneau, face opale bombée : terrasse, entrée, couloir.",
+  "FX8001/240x240BK": "Globe LED carré de 24 cm de côté, face opale sur base noire, pour cuisine, couloir, chambre ou entrée.",
+  "8001/240x240WH": "Globe LED carré de 24 cm de côté, face opale sur base noire, pour cuisine, couloir, chambre ou entrée.",
+  "MH66-18/WW": "Globe LED mural en forme de tonneau, face opale bombée et bords noirs : terrasse, entrée, couloir.",
+  "MH66-4/WW": "Globe LED ovale, face opale lisse sur base noire, à poser au mur ou au plafond : balcon, entrée, couloir.",
 };

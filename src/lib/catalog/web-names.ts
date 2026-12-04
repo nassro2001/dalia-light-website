@@ -469,4 +469,15 @@ export const webNames: Record<string, string> = {
   "b83482cb-a86d-4171-b704-501af8ac06e5": "Lampadaire de rue LED, lumière blanche",
   "4d35e6a0-55d9-4536-93d2-c33a7e0bbd26": "Lampadaire de rue LED, lumière jaune",
   "996ad90d-9109-47f5-b46a-ff9e710ac2eb": "Lampadaire de rue LED compact, lumière jaune",
+  // GLOBE LED
+  "MH66-4BJ": "Globe LED ovale blanc 20W",
+  "MH66-4BB": "Globe LED ovale blanc 20W",
+  "8003/15WBJ": "Globe LED ovale à cadre blanc 15W",
+  "8003-15WB": "Globe LED ovale à cadre blanc 15W",
+  "MH66-20/WW": "Globe LED Tonneau blanc",
+  "MH66-19/WH": "Globe LED Tonneau blanc",
+  "FX8001/240x240BK": "Globe LED carré noir 24 x 24 cm",
+  "8001/240x240WH": "Globe LED carré noir 24 x 24 cm",
+  "MH66-18/WW": "Globe LED Tonneau noir",
+  "MH66-4/WW": "Globe LED ovale noir",
 };

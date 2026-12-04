@@ -1646,6 +1646,76 @@ export const lightGroups: LightGroup[] = [
       interieur: { 3000: "/catalogue/scenes/globe3-3007-16-interieur.webp" },
     },
   },
+  {
+    lights: [
+      { cct: 3000, ref: "MH66-4BJ" },
+      { cct: 6500, ref: "MH66-4BB" },
+    ],
+    // Globe LED ovale blanc 20W (face opale lisse) : terrasse couverte au crépuscule.
+    scenes: {
+      exterieur: {
+        3000: "/catalogue/scenes/globeled-mh66-4b-exterieur-3000.webp",
+        6500: "/catalogue/scenes/globeled-mh66-4b-exterieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "8003/15WBJ" },
+      { cct: 6500, ref: "8003-15WB" },
+    ],
+    // Globe LED ovale à cadre blanc 15W : cour arrière avec évier en pierre le soir.
+    scenes: {
+      exterieur: {
+        3000: "/catalogue/scenes/globeled-8003-15w-exterieur-3000.webp",
+        6500: "/catalogue/scenes/globeled-8003-15w-exterieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH66-20/WW" },
+      { cct: 6500, ref: "MH66-19/WH" },
+    ],
+    // Globe LED Tonneau blanc (face opale bombée) : loggia avec hamac au crépuscule.
+    scenes: {
+      exterieur: {
+        3000: "/catalogue/scenes/globeled-mh66-20-19-exterieur-3000.webp",
+        6500: "/catalogue/scenes/globeled-mh66-20-19-exterieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "FX8001/240x240BK" },
+      { cct: 6500, ref: "8001/240x240WH" },
+    ],
+    // Globe LED carré noir 24 cm (au plafond) : cuisine en chêne clair.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/globeled-8001-240-interieur-3000.webp",
+        6500: "/catalogue/scenes/globeled-8001-240-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH66-18/WW" }],
+    // Globe LED Tonneau noir (bords noirs) : allée avec bambous la nuit.
+    scenes: {
+      exterieur: {
+        3000: "/catalogue/scenes/globeled-mh66-18-exterieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH66-4/WW" }],
+    // Globe LED ovale noir (face opale lisse) : coursive d’immeuble au crépuscule.
+    scenes: {
+      exterieur: {
+        3000: "/catalogue/scenes/globeled-mh66-4ww-exterieur-3000.webp",
+      },
+    },
+  },
 ];
 
 const byRef = new Map<string, LightGroup>();
