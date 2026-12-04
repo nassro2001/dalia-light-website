@@ -1716,6 +1716,96 @@ export const lightGroups: LightGroup[] = [
       },
     },
   },
+  {
+    lights: [{ cct: 6500, ref: "MH12-18/WH" }],
+    // Globe LED Blason blanc : entrée de maison avec frangipanier au crépuscule.
+    scenes: {
+      exterieur: {
+        6500: "/catalogue/scenes/globeled-mh12-18-exterieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MH12-19/BK" }],
+    // Globe LED Blason noir : galerie devant une boutique de fleurs le soir.
+    scenes: {
+      exterieur: {
+        6500: "/catalogue/scenes/globeled-mh12-19-exterieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MH66-12/WH" }],
+    // Globe LED Diamant blanc (pans coupés) : patio avec bougainvillier au crépuscule.
+    scenes: {
+      exterieur: {
+        6500: "/catalogue/scenes/globeled-mh66-12-exterieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MH12-70/MH12-2" }],
+    // Globe LED ovale à cadre noir : petit balcon d’appartement le soir.
+    scenes: {
+      exterieur: {
+        6500: "/catalogue/scenes/globeled-mh12-70-exterieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MH12-12/WH" }],
+    // Globe LED carré bois 24 cm (au plafond) : couloir scandinave.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/globeled-mh12-12-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MH12-15/WH" }],
+    // Globe LED carré bois 30 cm (au plafond) : chambre en bois clair.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/globeled-mh12-15-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "8001/300x300" }],
+    // Globe LED carré noir 30 cm (au plafond) : bureau moderne.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/globeled-8001-300-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "249978U" }],
+    // Globe LED rond blanc 24W 30 cm (au plafond) : cuisine bleu marine.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/globeled-249978u-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "7503/18AB" }],
+    // Globe LED rond blanc 18W 21 cm (au plafond) : cellier.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/globeled-7503-18-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "PL-40" }],
+    // Globe LED carré Illusion 40 cm (verre à damier) : salon au canapé vert olive.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/globeled-pl-40-interieur-3000.webp",
+      },
+    },
+  },
 ];
 
 const byRef = new Map<string, LightGroup>();
