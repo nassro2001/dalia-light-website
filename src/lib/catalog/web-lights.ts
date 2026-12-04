@@ -1966,6 +1966,24 @@ export const lightGroups: LightGroup[] = [
     },
     off: { exterieur: "/catalogue/scenes/globeled-mh66-13-exterieur-eteinte.webp" },
   },
+  {
+    lights: [{ cct: 3000, ref: "3520" }],
+    // Globe LED Illusion mural (verre bombé à damier) : cage d’escalier en chêne.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/globeled-3520-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "3521" }],
+    // Globe LED Miroir 3 boules (au plafond) : coin coiffeuse.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/globeled-3521-interieur-3000.webp",
+      },
+    },
+  },
 ];
 
 const byRef = new Map<string, LightGroup>();

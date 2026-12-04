@@ -500,4 +500,6 @@ export const webNames: Record<string, string> = {
   "MH66-5/B": "Globe LED Hublot blanc",
   "MH66-6/N": "Globe LED Hublot noir",
   "MH66-13/MH66-1": "Globe LED ovale strié",
+  "3520": "Globe LED Illusion mural",
+  "3521": "Globe LED Miroir 3 boules",
 };

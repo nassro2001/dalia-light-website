@@ -132,4 +132,6 @@ export const webDescriptions: Record<string, string> = {
   "MH66-5/B": "Globe LED rond de 20 cm de diamètre à large bord blanc, 3 couleurs de lumière (3000K, 4000K, 6500K), à poser au mur ou au plafond : terrasse, balcon, entrée, couloir.",
   "MH66-6/N": "Globe LED rond de 20 cm de diamètre à large bord noir, 3 couleurs de lumière (3000K, 4000K, 6500K), à poser au mur ou au plafond : terrasse, balcon, entrée, couloir.",
   "MH66-13/MH66-1": "Globe LED ovale à façade transparente striée, 3 couleurs de lumière (3000K, 4000K, 6500K), à poser au mur ou au plafond : terrasse, balcon, entrée, couloir.",
+  "3520": "Applique LED en verre bombé, motif damier en relief, lumière jaune 3000K, à poser au mur : couloir, escalier, chambre ou salon.",
+  "3521": "Plafonnier LED à disque miroir et 3 boules opales, lumière jaune 3000K, pour chambre, dressing, couloir ou entrée.",
 };
