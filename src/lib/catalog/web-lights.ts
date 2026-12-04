@@ -1806,6 +1806,166 @@ export const lightGroups: LightGroup[] = [
       },
     },
   },
+  {
+    lights: [
+      { cct: 3000, ref: "MH66-1/28WB" },
+      { cct: 4000, ref: "MH66-1/28WB" },
+      { cct: 6500, ref: "MH66-1/28WB" },
+    ],
+    // Globe LED rond blanc 28W (3 couleurs, au plafond) : atelier de couture.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/globeled-mh66-1-28-interieur-3000.webp",
+        4000: "/catalogue/scenes/globeled-mh66-1-28-interieur-4000.webp",
+        6500: "/catalogue/scenes/globeled-mh66-1-28-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/globeled-mh66-1-28-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH66-1/MH66-2/36WB" },
+      { cct: 4000, ref: "MH66-1/MH66-2/36WB" },
+      { cct: 6500, ref: "MH66-1/MH66-2/36WB" },
+    ],
+    // Globe LED rond blanc 36W 37 cm (3 couleurs, au plafond) : salon au canapé terracotta.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/globeled-mh66-1-36-interieur-3000.webp",
+        4000: "/catalogue/scenes/globeled-mh66-1-36-interieur-4000.webp",
+        6500: "/catalogue/scenes/globeled-mh66-1-36-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/globeled-mh66-1-36-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH66-1/48WB" },
+      { cct: 4000, ref: "MH66-1/48WB" },
+      { cct: 6500, ref: "MH66-1/48WB" },
+    ],
+    // Globe LED rond blanc 48W 47 cm (3 couleurs, au plafond) : grande salle à manger.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/globeled-mh66-1-48-interieur-3000.webp",
+        4000: "/catalogue/scenes/globeled-mh66-1-48-interieur-4000.webp",
+        6500: "/catalogue/scenes/globeled-mh66-1-48-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/globeled-mh66-1-48-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "8004/365BK" },
+      { cct: 4000, ref: "8004/365BK" },
+      { cct: 6500, ref: "8004/365BK" },
+    ],
+    // Globe LED rond noir 36 cm (3 couleurs, au plafond) : cuisine en brique.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/globeled-8004-365bk-interieur-3000.webp",
+        4000: "/catalogue/scenes/globeled-8004-365bk-interieur-4000.webp",
+        6500: "/catalogue/scenes/globeled-8004-365bk-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/globeled-8004-365bk-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "FX8004/285BK" },
+      { cct: 4000, ref: "FX8004/285BK" },
+      { cct: 6500, ref: "FX8004/285BK" },
+    ],
+    // Globe LED rond noir 28 cm (3 couleurs, au plafond) : entrée avec verrière noire.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/globeled-8004-285bk-interieur-3000.webp",
+        4000: "/catalogue/scenes/globeled-8004-285bk-interieur-4000.webp",
+        6500: "/catalogue/scenes/globeled-8004-285bk-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/globeled-8004-285bk-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "8004/285WH/MH12-4" },
+      { cct: 4000, ref: "8004/285WH/MH12-4" },
+      { cct: 6500, ref: "8004/285WH/MH12-4" },
+    ],
+    // Globe LED rond blanc 28 cm (3 couleurs, au plafond) : salle de jeux.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/globeled-8004-285wh-interieur-3000.webp",
+        4000: "/catalogue/scenes/globeled-8004-285wh-interieur-4000.webp",
+        6500: "/catalogue/scenes/globeled-8004-285wh-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/globeled-8004-285wh-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "8004/285SL" },
+      { cct: 4000, ref: "8004/285SL" },
+      { cct: 6500, ref: "8004/285SL" },
+    ],
+    // Globe LED rond argent 28 cm (3 couleurs, au plafond) : cuisine gris perle.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/globeled-8004-285sl-interieur-3000.webp",
+        4000: "/catalogue/scenes/globeled-8004-285sl-interieur-4000.webp",
+        6500: "/catalogue/scenes/globeled-8004-285sl-interieur-6500.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/globeled-8004-285sl-interieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH66-5/B" },
+      { cct: 4000, ref: "MH66-5/B" },
+      { cct: 6500, ref: "MH66-5/B" },
+    ],
+    // Globe LED Hublot blanc 20 cm (3 couleurs) : terrasse couverte avec salon en rotin.
+    scenes: {
+      exterieur: {
+        3000: "/catalogue/scenes/globeled-mh66-5-exterieur-3000.webp",
+        4000: "/catalogue/scenes/globeled-mh66-5-exterieur-4000.webp",
+        6500: "/catalogue/scenes/globeled-mh66-5-exterieur-6500.webp",
+      },
+    },
+    off: { exterieur: "/catalogue/scenes/globeled-mh66-5-exterieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH66-6/N" },
+      { cct: 4000, ref: "MH66-6/N" },
+      { cct: 6500, ref: "MH66-6/N" },
+    ],
+    // Globe LED Hublot noir 20 cm (3 couleurs) : toit-terrasse avec barbecue.
+    scenes: {
+      exterieur: {
+        3000: "/catalogue/scenes/globeled-mh66-6-exterieur-3000.webp",
+        4000: "/catalogue/scenes/globeled-mh66-6-exterieur-4000.webp",
+        6500: "/catalogue/scenes/globeled-mh66-6-exterieur-6500.webp",
+      },
+    },
+    off: { exterieur: "/catalogue/scenes/globeled-mh66-6-exterieur-eteinte.webp" },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH66-13/MH66-1" },
+      { cct: 4000, ref: "MH66-13/MH66-1" },
+      { cct: 6500, ref: "MH66-13/MH66-1" },
+    ],
+    // Globe LED ovale strié (3 couleurs) : terrasse de bungalow en bord de mer.
+    scenes: {
+      exterieur: {
+        3000: "/catalogue/scenes/globeled-mh66-13-exterieur-3000.webp",
+        4000: "/catalogue/scenes/globeled-mh66-13-exterieur-4000.webp",
+        6500: "/catalogue/scenes/globeled-mh66-13-exterieur-6500.webp",
+      },
+    },
+    off: { exterieur: "/catalogue/scenes/globeled-mh66-13-exterieur-eteinte.webp" },
+  },
 ];
 
 const byRef = new Map<string, LightGroup>();
