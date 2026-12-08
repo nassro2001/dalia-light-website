@@ -506,4 +506,7 @@ export const webNames: Record<string, string> = {
   "MH62-16/12W": "Globe LED mural noir à détecteur, rectangle",
   "MH62-17/12W": "Globe LED mural noir à détecteur, cube",
   "MH66-10/15W": "Globe LED ovale à détecteur 15W",
+  // LED HEXAGONALE
+  "1050204037": "LED hexagonale",
+  "1050204039": "LED hexagonale",
 };

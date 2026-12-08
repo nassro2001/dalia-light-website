@@ -2030,6 +2030,19 @@ export const lightGroups: LightGroup[] = [
     off: { exterieur: "/catalogue/scenes/globeled-mh66-10-exterieur-eteinte.webp" },
     sensor: true,
   },
+  {
+    lights: [
+      { cct: 4000, ref: "1050204037" },
+      { cct: 6500, ref: "1050204039" },
+    ],
+    // LED hexagonale, kit 14 hexagones 4,84 x 2,45 m (plan du guide d’installation) : salle de sport.
+    scenes: {
+      interieur: {
+        4000: "/catalogue/scenes/hex-kit-14-interieur-4000.webp",
+        6500: "/catalogue/scenes/hex-kit-14-interieur-6500.webp",
+      },
+    },
+  },
 ];
 
 const byRef = new Map<string, LightGroup>();
