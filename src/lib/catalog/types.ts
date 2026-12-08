@@ -57,6 +57,8 @@ export type ProductLights = {
   lighting?: string;
   /** Applique 3 couleurs : la scène éteinte, par décor. La fiche montre alors un interrupteur qui part de l'état éteint. */
   off?: Partial<Record<Decor, string>>;
+  /** Globe à détecteur : s'allume au survol de la souris, et au défilement sur téléphone. */
+  sensor?: boolean;
 };
 
 export type Showroom = {

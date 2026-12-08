@@ -102,6 +102,7 @@ function toProduct(p: ErpProduct): Product {
           bulb: group.bulb,
           lighting: group.lighting,
           off: group.off,
+          sensor: group.sensor,
         }
       : undefined,
   };

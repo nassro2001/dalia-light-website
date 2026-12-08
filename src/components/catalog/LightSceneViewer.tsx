@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { ZoomIn } from "lucide-react";
 import type { ProductLights } from "@/lib/catalog/types";
 import { cctHint, cctLabel, decorLabels, isSwitchable, type Cct, type Decor } from "@/lib/catalog/web-lights";
@@ -36,6 +36,14 @@ type Props = {
   onIndexChange: (index: number) => void;
   onDecorChange: (decor: Decor) => void;
   onZoom: () => void;
+};
+
+// Écran tactile (pas de survol) : le détecteur se déclenche au défilement ou au toucher.
+const noHover = () => window.matchMedia("(hover: none)");
+const subscribeHover = (cb: () => void) => {
+  const m = noHover();
+  m.addEventListener("change", cb);
+  return () => m.removeEventListener("change", cb);
 };
 
 const HEX = "50,4 90,27 90,73 50,96 10,73 10,27";
@@ -133,11 +141,46 @@ function offSceneFor(lights: ProductLights, decor: Decor | undefined): string | 
 export function LightSceneViewer({ name, lights, index, decor, onIndexChange, onDecorChange, onZoom }: Props) {
   const [swap, setSwap] = useState(0);
   // Applique 3 couleurs : comme en vrai, elle arrive éteinte ; chaque allumage passe à la teinte suivante.
-  const hasSwitch = isSwitchable(lights) && Boolean(lights.off);
+  // Globe à détecteur : il arrive éteint et s'allume au passage (souris sur la photo ; sur téléphone, quand la photo
+  // arrive à l'écran ou qu'on la touche), puis s'éteint peu après. L'interrupteur le force allumé en continu.
+  const sensor = Boolean(lights.sensor && lights.off);
+  const hasSwitch = (isSwitchable(lights) && Boolean(lights.off)) || sensor;
   const [isOn, setIsOn] = useState(!hasSwitch);
   const [wasOn, setWasOn] = useState(false);
+  const [detected, setDetected] = useState(false);
+  const coarse = useSyncExternalStore(subscribeHover, () => noHover().matches, () => false);
+  const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  const frame = useRef<HTMLButtonElement>(null);
   const offScene = offSceneFor(lights, decor);
-  const current = isOn || !offScene ? sceneFor(lights, index, decor) : offScene;
+  const lit = isOn || detected;
+  const current = lit || !offScene ? sceneFor(lights, index, decor) : offScene;
+
+  const detect = (ms: number) => {
+    clearTimeout(timer.current);
+    setDetected(true);
+    timer.current = setTimeout(() => setDetected(false), ms);
+  };
+  const leave = () => {
+    clearTimeout(timer.current);
+    timer.current = setTimeout(() => setDetected(false), 1200);
+  };
+
+  useEffect(() => {
+    if (!sensor) return;
+    const el = frame.current;
+    if (!coarse || !el) return () => clearTimeout(timer.current);
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (e.isIntersecting) detect(4000);
+      },
+      { threshold: 0.6 },
+    );
+    io.observe(el);
+    return () => {
+      io.disconnect();
+      clearTimeout(timer.current);
+    };
+  }, [sensor, coarse]);
   const decors = decorsOf(lights);
   const option = lights.options[index];
 
@@ -159,6 +202,11 @@ export function LightSceneViewer({ name, lights, index, decor, onIndexChange, on
 
   // L'interrupteur : allumé → éteint ; éteint → allumé, dans la teinte suivante (la première au tout premier allumage).
   const toggle = () => {
+    if (sensor) {
+      setIsOn(!isOn);
+      if (isOn) setDetected(false);
+      return;
+    }
     if (isOn) {
       setIsOn(false);
       return;
@@ -174,7 +222,10 @@ export function LightSceneViewer({ name, lights, index, decor, onIndexChange, on
     <div>
       <button
         type="button"
-        onClick={onZoom}
+        ref={frame}
+        onClick={() => (sensor && coarse && !lit ? detect(4000) : onZoom())}
+        onPointerEnter={(e) => sensor && e.pointerType === "mouse" && detect(60000)}
+        onPointerLeave={(e) => sensor && e.pointerType === "mouse" && leave()}
         className="group relative block aspect-square w-full cursor-zoom-in overflow-hidden bg-platre"
         aria-label={`Agrandir la photo de ${name}`}
       >
@@ -184,7 +235,7 @@ export function LightSceneViewer({ name, lights, index, decor, onIndexChange, on
             src={src}
             alt={
               src === current
-                ? `${name}, ${isOn ? (option ? cctLabel(option.cct) : "") : "éteinte"}${decor ? `, ${decorLabels[decor].toLowerCase()}` : ""}`
+                ? `${name}, ${lit ? (option ? cctLabel(option.cct) : "") : "éteinte"}${decor ? `, ${decorLabels[decor].toLowerCase()}` : ""}`
                 : ""
             }
             fill
@@ -195,7 +246,7 @@ export function LightSceneViewer({ name, lights, index, decor, onIndexChange, on
             }`}
           />
         ))}
-        {swap > 0 && option && isOn && (
+        {swap > 0 && option && isOn && !sensor && (
           <span key={swap} aria-hidden="true" className="light-swap pointer-events-none absolute inset-0" style={{ "--swap": glow[option.cct] } as React.CSSProperties} />
         )}
         <span
@@ -209,9 +260,20 @@ export function LightSceneViewer({ name, lights, index, decor, onIndexChange, on
       <div className="mt-5 flex flex-col gap-5 sm:flex-row sm:gap-10">
         {hasSwitch && (
           <WallSwitch
-            on={isOn}
+            on={lit}
             onToggle={toggle}
-            label={isOn && option ? `Allumée, ${cctLabel(option.cct)} ${cctHint(option.cct)}` : "Éteinte"}
+            label={
+              sensor
+                ? isOn
+                  ? "Allumé en continu"
+                  : lit
+                    ? "Détecteur : allumé au passage"
+                    : coarse
+                      ? "Détecteur : touchez la photo pour passer devant"
+                      : "Détecteur : passez la souris sur la photo"
+                : isOn && option ? `Allumée, ${cctLabel(option.cct)} ${cctHint(option.cct)}`
+                  : "Éteinte"
+            }
             colors={lights.options.map((o) => glow[o.cct])}
             active={index}
           />

@@ -29,6 +29,8 @@ export type LightGroup = {
   lighting?: string;
   /** Applique 3 couleurs (une seule référence) : la scène éteinte par décor, pour l'interrupteur de la fiche. */
   off?: Partial<Record<Decor, string>>;
+  /** Globe à détecteur de mouvement : scène allumée + scène éteinte (`off`) ; il s'allume au passage. */
+  sensor?: boolean;
 };
 
 export const lightGroups: LightGroup[] = [
