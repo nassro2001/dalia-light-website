@@ -509,4 +509,16 @@ export const webNames: Record<string, string> = {
   // LED HEXAGONALE
   "1050204037": "LED hexagonale",
   "1050204039": "LED hexagonale",
+  // REGLETTES
+  "INGR371/20": "Réglette LED Ingelec 60 cm",
+  "INGR371/40": "Réglette LED Ingelec 1m20",
+  "510175U": "Réglette étanche Zenitech 60 cm",
+  "INGR983/20": "Réglette étanche Ingelec 60 cm",
+  "INGR983/40": "Réglette étanche Ingelec 1m20",
+  "MDL-BLL1245W65-01": "Réglette LED Midea 1m20 45W",
+  "510176U": "Réglette LED étanche Zenitech 1m20",
+  "INGR989/40": "Réglette LED étanche Ingelec 1m20 36W",
+  "INGR361/18": "Réglette LED plate Ingelec 18W",
+  "MH10-34": "Réglette LED Dalia 1m20 3 rangées (2 couleurs dispo)",
+  "MH10-15": "Réglette LED Dalia 1m20 3 rangées (2 couleurs dispo)",
 };

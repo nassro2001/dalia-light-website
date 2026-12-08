@@ -2043,6 +2043,100 @@ export const lightGroups: LightGroup[] = [
       },
     },
   },
+  {
+    lights: [{ cct: 6500, ref: "INGR371/20" }],
+    // Réglette Ingelec 60 cm (tube LED) : petit atelier.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/reglette-ingr371-20-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "INGR371/40" }],
+    // Réglette Ingelec 1m20 (tube LED) : couloir de bureau.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/reglette-ingr371-40-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "510175U" }],
+    // Réglette étanche Zenitech 60 cm : buanderie.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/reglette-510175u-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "INGR983/20" }],
+    // Réglette étanche Ingelec 60 cm : réserve.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/reglette-ingr983-20-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "INGR983/40" }],
+    // Réglette étanche Ingelec 1m20 : parking couvert.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/reglette-ingr983-40-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-BLL1245W65-01" }],
+    // Réglette LED Midea 1m20 45W : open-space.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/reglette-mdl-bll1245w65-01-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "510176U" }],
+    // Réglette LED étanche Zenitech 1m20 : station de lavage.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/reglette-510176u-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "INGR989/40" }],
+    // Réglette LED étanche Ingelec 1m20 36W : entrepôt.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/reglette-ingr989-40-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "INGR361/18" }],
+    // Réglette LED plate Ingelec 18W : cuisine de restaurant.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/reglette-ingr361-18-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH10-34" },
+      { cct: 6500, ref: "MH10-15" },
+    ],
+    // Réglette LED Dalia 1m20 3 rangées (3000K et 6500K) : petite boutique.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/reglette-mh10-34-interieur-3000.webp",
+        6500: "/catalogue/scenes/reglette-mh10-34-interieur-6500.webp",
+      },
+    },
+  },
 ];
 
 const byRef = new Map<string, LightGroup>();

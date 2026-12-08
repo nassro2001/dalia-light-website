@@ -63,6 +63,8 @@ export function ProductDetail({ product }: { product: Product }) {
     setAdded(true);
   };
 
+  // Marque fournisseur (Ingelec, Zenitech, Midea) lue dans le nom du site.
+  const brand = /\b(Ingelec|Zenitech|Midea)\b/i.exec(chosen.name)?.[1];
   const specs: [string, string][] = [
     ...(showReferences ? ([["Référence", chosen.reference]] as [string, string][]) : []),
     ...(light
@@ -73,6 +75,7 @@ export function ProductDetail({ product }: { product: Product }) {
           ],
         ] as [string, string][])
       : []),
+    ...(brand ? ([["Marque", brand]] as [string, string][]) : []),
     ["Catégorie", product.category.name],
   ];
 

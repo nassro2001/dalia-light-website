@@ -141,4 +141,16 @@ export const webDescriptions: Record<string, string> = {
   // LED HEXAGONALE
   "1050204037": "Kit LED hexagonal à poser au plafond : 14 hexagones en tubes LED de 44 cm dans un cadre lumineux, 4,84 x 2,45 m une fois monté. Lumière 4000K (neutre) ou 6500K (blanche). Pour salle de sport, garage, atelier auto, salon de coiffure ou boutique.",
   "1050204039": "Kit LED hexagonal à poser au plafond : 14 hexagones en tubes LED de 44 cm dans un cadre lumineux, 4,84 x 2,45 m une fois monté. Lumière 4000K (neutre) ou 6500K (blanche). Pour salle de sport, garage, atelier auto, salon de coiffure ou boutique.",
+  // REGLETTES
+  "INGR371/20": "Réglette Ingelec de 60 cm avec son tube LED, lumière blanche 6500K. Pour atelier, cellier, garage, cuisine ou placard.",
+  "INGR371/40": "Réglette Ingelec de 1m20 avec son tube LED, lumière blanche 6500K. Pour bureau, couloir, magasin, atelier ou garage.",
+  "510175U": "Réglette étanche Zenitech de 60 cm avec son tube LED, lumière blanche 6500K. Résiste à l’eau et à la poussière : buanderie, garage, terrasse couverte, local technique.",
+  "INGR983/20": "Réglette étanche simple Ingelec de 60 cm, lumière blanche 6500K. Résiste à l’eau et à la poussière : réserve, buanderie, garage, local technique.",
+  "INGR983/40": "Réglette étanche simple Ingelec de 1m20, lumière blanche 6500K. Résiste à l’eau et à la poussière : parking, garage, entrepôt, local technique.",
+  "MDL-BLL1245W65-01": "Réglette LED Midea de 1m20, 45W, diffuseur opale, lumière blanche 6500K. Pour bureau, magasin, salle de classe, atelier ou garage.",
+  "510176U": "Réglette LED étanche Zenitech de 1m20, lumière blanche 6500K. Résiste à l’eau et à la poussière : lavage auto, garage, parking, entrepôt.",
+  "INGR989/40": "Réglette LED étanche Ingelec de 1m20, 36W, lumière blanche 6500K. Résiste à l’eau et à la poussière : entrepôt, garage, parking, local technique.",
+  "INGR361/18": "Réglette LED plate Ingelec 18W, diffuseur prismatique, lumière blanche 6500K. Pour cuisine, bureau, magasin, couloir ou atelier.",
+  "MH10-34": "Réglette LED Dalia de 1m20, 3 rangées de LED, lumière jaune 3000K ou blanche 6500K. Pour magasin, atelier, garage, bureau ou couloir.",
+  "MH10-15": "Réglette LED Dalia de 1m20, 3 rangées de LED, lumière jaune 3000K ou blanche 6500K. Pour magasin, atelier, garage, bureau ou couloir.",
 };
