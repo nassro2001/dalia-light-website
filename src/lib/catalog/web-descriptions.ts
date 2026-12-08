@@ -153,4 +153,5 @@ export const webDescriptions: Record<string, string> = {
   "INGR361/18": "Réglette LED plate Ingelec 18W, diffuseur prismatique, lumière blanche 6500K. Pour cuisine, bureau, magasin, couloir ou atelier.",
   "MH10-34": "Réglette LED Dalia de 1m20, 3 rangées de LED, lumière jaune 3000K ou blanche 6500K. Pour magasin, atelier, garage, bureau ou couloir.",
   "MH10-15": "Réglette LED Dalia de 1m20, 3 rangées de LED, lumière jaune 3000K ou blanche 6500K. Pour magasin, atelier, garage, bureau ou couloir.",
+  "INGR984/40": "Réglette étanche double Ingelec de 1m20 avec ses deux tubes LED, lumière blanche 6500K. Résiste à l’eau et à la poussière : atelier, garage, parking, entrepôt ou local technique.",
 };

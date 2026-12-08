@@ -2147,6 +2147,15 @@ export const lightGroups: LightGroup[] = [
       },
     },
   },
+  {
+    lights: [{ cct: 6500, ref: "INGR984/40" }],
+    // Réglette étanche double Ingelec 1m20 (2 tubes LED) : atelier mécanique.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/reglette-ingr984-40-interieur-6500.webp",
+      },
+    },
+  },
 ];
 
 const byRef = new Map<string, LightGroup>();

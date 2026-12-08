@@ -522,4 +522,5 @@ export const webNames: Record<string, string> = {
   "INGR361/18": "Réglette LED plate Ingelec 18W",
   "MH10-34": "Réglette LED Dalia 1m20 3 rangées (2 couleurs dispo)",
   "MH10-15": "Réglette LED Dalia 1m20 3 rangées (2 couleurs dispo)",
+  "INGR984/40": "Réglette étanche double Ingelec 1m20",
 };
