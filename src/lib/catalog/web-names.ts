@@ -502,4 +502,8 @@ export const webNames: Record<string, string> = {
   "MH66-13/MH66-1": "Globe LED ovale strié",
   "3520": "Globe LED Illusion mural",
   "3521": "Globe LED Miroir 3 boules",
+  "MH66-2J/30W": "Globe LED rond à détecteur 30W",
+  "MH62-16/12W": "Globe LED mural noir à détecteur, rectangle",
+  "MH62-17/12W": "Globe LED mural noir à détecteur, cube",
+  "MH66-10/15W": "Globe LED ovale à détecteur 15W",
 };

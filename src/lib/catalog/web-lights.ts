@@ -1986,6 +1986,50 @@ export const lightGroups: LightGroup[] = [
       },
     },
   },
+  {
+    lights: [{ cct: 3000, ref: "MH66-2J/30W" }],
+    // Globe LED rond à détecteur 25 cm (au plafond) : palier d’immeuble.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/globeled-mh66-2j-interieur-3000.webp",
+      },
+    },
+    off: { interieur: "/catalogue/scenes/globeled-mh66-2j-interieur-eteinte.webp" },
+    sensor: true,
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH62-16/12W" }],
+    // Globe LED mural noir à détecteur (rectangle) : allée de garage la nuit.
+    scenes: {
+      exterieur: {
+        3000: "/catalogue/scenes/globeled-mh62-16-exterieur-3000.webp",
+      },
+    },
+    off: { exterieur: "/catalogue/scenes/globeled-mh62-16-exterieur-eteinte.webp" },
+    sensor: true,
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH62-17/12W" }],
+    // Globe LED mural cube à détecteur : portillon d’entrée la nuit.
+    scenes: {
+      exterieur: {
+        3000: "/catalogue/scenes/globeled-mh62-17-exterieur-3000.webp",
+      },
+    },
+    off: { exterieur: "/catalogue/scenes/globeled-mh62-17-exterieur-eteinte.webp" },
+    sensor: true,
+  },
+  {
+    lights: [{ cct: 6500, ref: "MH66-10/15W" }],
+    // Globe LED ovale à détecteur : passage de service la nuit.
+    scenes: {
+      exterieur: {
+        6500: "/catalogue/scenes/globeled-mh66-10-exterieur-6500.webp",
+      },
+    },
+    off: { exterieur: "/catalogue/scenes/globeled-mh66-10-exterieur-eteinte.webp" },
+    sensor: true,
+  },
 ];
 
 const byRef = new Map<string, LightGroup>();

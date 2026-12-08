@@ -134,4 +134,8 @@ export const webDescriptions: Record<string, string> = {
   "MH66-13/MH66-1": "Globe LED ovale à façade transparente striée, 3 couleurs de lumière (3000K, 4000K, 6500K), à poser au mur ou au plafond : terrasse, balcon, entrée, couloir.",
   "3520": "Applique LED en verre bombé, motif damier en relief, lumière jaune 3000K, à poser au mur : couloir, escalier, chambre ou salon.",
   "3521": "Plafonnier LED à disque miroir et 3 boules opales, lumière jaune 3000K, pour chambre, dressing, couloir ou entrée.",
+  "MH66-2J/30W": "Globe LED rond de 25 cm à détecteur de mouvement, 30W, lumière jaune 3000K : il s’allume tout seul au passage. Pour palier, couloir, entrée, cage d’escalier.",
+  "MH62-16/12W": "Applique LED murale noire à détecteur de mouvement, 12W, lumière jaune 3000K : elle s’allume toute seule au passage. Pour garage, allée, porte de service, façade.",
+  "MH62-17/12W": "Applique LED murale cube noire et opale à détecteur de mouvement, 12W, lumière jaune 3000K : elle s’allume toute seule au passage. Pour portail, entrée, allée, porte de service.",
+  "MH66-10/15W": "Globe LED ovale à détecteur de mouvement, 15W, lumière blanche 6500K : il s’allume tout seul au passage. Pour passage, porte de service, allée, garage.",
 };
