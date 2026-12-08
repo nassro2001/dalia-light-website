@@ -59,6 +59,8 @@ export type ProductLights = {
   off?: Partial<Record<Decor, string>>;
   /** Globe à détecteur : s'allume au survol de la souris, et au défilement sur téléphone. */
   sensor?: boolean;
+  /** Nom des décors propre à cet article (ex. « Garage » au lieu de « Extérieur »). */
+  decorNames?: Partial<Record<Decor, string>>;
 };
 
 export type Showroom = {

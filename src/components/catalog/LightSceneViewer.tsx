@@ -235,7 +235,7 @@ export function LightSceneViewer({ name, lights, index, decor, onIndexChange, on
             src={src}
             alt={
               src === current
-                ? `${name}, ${lit ? (option ? cctLabel(option.cct) : "") : "éteinte"}${decor ? `, ${decorLabels[decor].toLowerCase()}` : ""}`
+                ? `${name}, ${lit ? (option ? cctLabel(option.cct) : "") : "éteinte"}${decor ? `, ${(lights.decorNames?.[decor] ?? decorLabels[decor]).toLowerCase()}` : ""}`
                 : ""
             }
             fill
@@ -320,7 +320,7 @@ export function LightSceneViewer({ name, lights, index, decor, onIndexChange, on
                     d === decor ? "border-flamme text-fg" : "border-line-strong text-fg-2 hover:text-fg"
                   }`}
                 >
-                  {decorLabels[d]}
+                  {lights.decorNames?.[d] ?? decorLabels[d]}
                 </button>
               ))}
             </div>

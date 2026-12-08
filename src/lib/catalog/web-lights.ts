@@ -31,6 +31,8 @@ export type LightGroup = {
   off?: Partial<Record<Decor, string>>;
   /** Globe à détecteur de mouvement : scène allumée + scène éteinte (`off`) ; il s'allume au passage. */
   sensor?: boolean;
+  /** Nom des décors propre à cet article (ex. « Garage » au lieu de « Extérieur »). */
+  decorNames?: Partial<Record<Decor, string>>;
 };
 
 export const lightGroups: LightGroup[] = [
@@ -2032,16 +2034,24 @@ export const lightGroups: LightGroup[] = [
   },
   {
     lights: [
+      { cct: 3000, ref: "1050204038" },
       { cct: 4000, ref: "1050204037" },
       { cct: 6500, ref: "1050204039" },
     ],
-    // LED hexagonale, kit 14 hexagones 4,84 x 2,45 m (plan du guide d’installation) : salle de sport.
+    // LED hexagonale, kit 14 hexagones 4,84 x 2,45 m (plan du guide d’installation) : salle de sport et garage.
     scenes: {
       interieur: {
+        3000: "/catalogue/scenes/hex-kit-14-interieur-3000.webp",
         4000: "/catalogue/scenes/hex-kit-14-interieur-4000.webp",
         6500: "/catalogue/scenes/hex-kit-14-interieur-6500.webp",
       },
+      exterieur: {
+        3000: "/catalogue/scenes/hex-kit-14-exterieur-3000.webp",
+        4000: "/catalogue/scenes/hex-kit-14-exterieur-4000.webp",
+        6500: "/catalogue/scenes/hex-kit-14-exterieur-6500.webp",
+      },
     },
+    decorNames: { interieur: "Salle de sport", exterieur: "Garage" },
   },
   {
     lights: [{ cct: 6500, ref: "INGR371/20" }],

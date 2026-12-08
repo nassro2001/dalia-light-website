@@ -139,8 +139,8 @@ export const webDescriptions: Record<string, string> = {
   "MH62-17/12W": "Applique LED murale cube noire et opale à détecteur de mouvement, 12W, lumière jaune 3000K : elle s’allume toute seule au passage. Pour portail, entrée, allée, porte de service.",
   "MH66-10/15W": "Globe LED ovale à détecteur de mouvement, 15W, lumière blanche 6500K : il s’allume tout seul au passage. Pour passage, porte de service, allée, garage.",
   // LED HEXAGONALE
-  "1050204037": "Kit LED hexagonal à poser au plafond : 14 hexagones en tubes LED de 44 cm dans un cadre lumineux, 4,84 x 2,45 m une fois monté. Lumière 4000K (neutre) ou 6500K (blanche). Pour salle de sport, garage, atelier auto, salon de coiffure ou boutique.",
-  "1050204039": "Kit LED hexagonal à poser au plafond : 14 hexagones en tubes LED de 44 cm dans un cadre lumineux, 4,84 x 2,45 m une fois monté. Lumière 4000K (neutre) ou 6500K (blanche). Pour salle de sport, garage, atelier auto, salon de coiffure ou boutique.",
+  "1050204037": "Kit LED hexagonal à poser au plafond : 14 hexagones en tubes LED de 44 cm dans un cadre lumineux, 4,84 x 2,45 m une fois monté. Lumière 3000K (chaude), 4000K (neutre) ou 6500K (blanche). Pour salle de sport, garage, atelier auto, salon de coiffure ou boutique.",
+  "1050204039": "Kit LED hexagonal à poser au plafond : 14 hexagones en tubes LED de 44 cm dans un cadre lumineux, 4,84 x 2,45 m une fois monté. Lumière 3000K (chaude), 4000K (neutre) ou 6500K (blanche). Pour salle de sport, garage, atelier auto, salon de coiffure ou boutique.",
   // REGLETTES
   "INGR371/20": "Réglette Ingelec de 60 cm avec son tube LED, lumière blanche 6500K. Pour atelier, cellier, garage, cuisine ou placard.",
   "INGR371/40": "Réglette Ingelec de 1m20 avec son tube LED, lumière blanche 6500K. Pour bureau, couloir, magasin, atelier ou garage.",
