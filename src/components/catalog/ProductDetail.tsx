@@ -64,7 +64,10 @@ export function ProductDetail({ product }: { product: Product }) {
   };
 
   // Marque fournisseur (Ingelec, Zenitech, Midea) lue dans le nom du site.
-  const brand = /\b(Ingelec|Zenitech|Midea)\b/i.exec(chosen.name)?.[1];
+  const brandFound = /\b(Ingelec|Zenitech|Midea)\b/i.exec(chosen.name)?.[1];
+  const brand = brandFound && brandFound.charAt(0).toUpperCase() + brandFound.slice(1).toLowerCase();
+  // Puissance écrite dans le nom : « Spot Midea 10W encastré » → 10 W.
+  const watts = /(?:^|\s)(\d+(?:[.,]\d+)?)\s?W\b/i.exec(chosen.name)?.[1];
   const specs: [string, string][] = [
     ...(showReferences ? ([["Référence", chosen.reference]] as [string, string][]) : []),
     ...(light
@@ -75,6 +78,7 @@ export function ProductDetail({ product }: { product: Product }) {
           ],
         ] as [string, string][])
       : []),
+    ...(watts ? ([["Puissance", `${watts} W`]] as [string, string][]) : []),
     ...(brand ? ([["Marque", brand]] as [string, string][]) : []),
     ["Catégorie", product.category.name],
   ];

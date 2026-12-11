@@ -38,6 +38,9 @@ function plain(text: string) {
 // Mots que l'ERP écrit sans accent, en abrégé ou qui doivent rester en capitales.
 const WORDS: Record<string, string> = {
   led: "LED",
+  midea: "Midea",
+  ingelec: "Ingelec",
+  zenitech: "Zenitech",
   dpn: "DPN",
   detecteur: "détecteur",
   encastre: "encastré",
