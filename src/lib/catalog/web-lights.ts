@@ -2439,6 +2439,196 @@ export const lightGroups: LightGroup[] = [
       },
     },
   },
+  {
+    lights: [{ cct: 6500, ref: "INGPLADER10B" }],
+    productPhoto: true,
+    // Spot Ingelec 10W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-ingplader10b-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "INGPLADER10J" }],
+    productPhoto: true,
+    // Spot Ingelec 10W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-ingplader10j-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "INGPLBR18EJ" }],
+    productPhoto: true,
+    // Spot Ingelec 18W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-ingplbr18ej-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "INGPLBR18EB" }],
+    productPhoto: true,
+    // Spot Ingelec 18W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-ingplbr18eb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "INGPLADER18B" }],
+    productPhoto: true,
+    // Spot Ingelec 18W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-ingplader18b-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "INGPLBR24EB" }],
+    productPhoto: true,
+    // Spot Ingelec 24W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-ingplbr24eb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "INGPLADER24B" }],
+    productPhoto: true,
+    // Spot Ingelec 24W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-ingplader24b-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "INGLEDA11B22J232" }],
+    productPhoto: true,
+    // Spot Ingelec 24W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-ingleda11b22j232-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "INGPLADEC36B" }],
+    productPhoto: true,
+    // Spot Ingelec 36W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-ingpladec36b-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "INGPLADEC36J" }],
+    productPhoto: true,
+    // Spot Ingelec 36W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-ingpladec36j-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "INGPLADER36J" }],
+    productPhoto: true,
+    // Spot Ingelec 36W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-ingplader36j-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "INGPLBR03EB" }],
+    productPhoto: true,
+    // Spot Ingelec 3W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-ingplbr03eb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "INGLEDA11B22J221" }],
+    productPhoto: true,
+    // Spot Ingelec 3W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-ingleda11b22j221-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "INGPLBR06EB" }],
+    productPhoto: true,
+    // Spot Ingelec 6W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-ingplbr06eb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "INGSLIR7W2B" }],
+    productPhoto: true,
+    // Spot Ingelec 7W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-ingslir7w2b-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "INGSLIR7W2J" }],
+    productPhoto: true,
+    // Spot Ingelec 7W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-ingslir7w2j-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "INGSLIR7W2NB" }],
+    productPhoto: true,
+    // Spot Ingelec 7W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-ingslir7w2nb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "INGLEDA11B" }],
+    productPhoto: true,
+    // Spot Ingelec 6W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-ingleda11b-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "INGPLC12AB" }],
+    productPhoto: true,
+    // Spot Ingelec 12W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-ingplc12ab-interieur-6500.webp",
+      },
+    },
+  },
 ];
 
 const byRef = new Map<string, LightGroup>();
