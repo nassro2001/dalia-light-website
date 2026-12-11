@@ -31,6 +31,8 @@ export type LightGroup = {
   off?: Partial<Record<Decor, string>>;
   /** Globe à détecteur de mouvement : scène allumée + scène éteinte (`off`) ; il s'allume au passage. */
   sensor?: boolean;
+  /** Montrer aussi la photo du produit (ERP) sous la mise en scène : vignette qui s'ouvre en grand. */
+  productPhoto?: boolean;
   /** Nom des décors propre à cet article (ex. « Garage » au lieu de « Extérieur »). */
   decorNames?: Partial<Record<Decor, string>>;
 };
@@ -2153,6 +2155,284 @@ export const lightGroups: LightGroup[] = [
     scenes: {
       interieur: {
         6500: "/catalogue/scenes/reglette-ingr984-40-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-DLM80R24-03" }],
+    productPhoto: true,
+    // Spot Midea 24W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mdl-dlm80r24-03-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MDL-DL40R10W-03A" },
+      { cct: 4000, ref: "MDL-DL40R10W-03A" },
+      { cct: 6500, ref: "MDL-DL40R10W-03A" },
+    ],
+    productPhoto: true,
+    // Spot Midea 10W 3 couleurs : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mdl-dl40r10w-03a-interieur-3000.webp",
+        4000: "/catalogue/scenes/spot-mdl-dl40r10w-03a-interieur-4000.webp",
+        6500: "/catalogue/scenes/spot-mdl-dl40r10w-03a-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-DL40R10W-03B" }],
+    productPhoto: true,
+    // Spot Midea 10W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mdl-dl40r10w-03b-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MDL-DL40R10W-03J" }],
+    productPhoto: true,
+    // Spot Midea 10W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mdl-dl40r10w-03j-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-DL50R14W-03B" }],
+    productPhoto: true,
+    // Spot Midea 14W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mdl-dl50r14w-03b-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-DLM06R16W-02B" }],
+    productPhoto: true,
+    // Spot Midea 16W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mdl-dlm06r16w-02b-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-PSS24WB" }],
+    productPhoto: true,
+    // Spot Midea 24W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mdl-pss24wb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-DL08R24W-02B" }],
+    productPhoto: true,
+    // Spot Midea 24W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mdl-dl08r24w-02b-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-25R04W-03-6500" }],
+    productPhoto: true,
+    // Spot Midea 4W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mdl-25r04w-03-6500-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MDL-DL25R04W-03A" },
+      { cct: 4000, ref: "MDL-DL25R04W-03A" },
+      { cct: 6500, ref: "MDL-DL25R04W-03A" },
+    ],
+    productPhoto: true,
+    // Spot Midea 4W 3 couleurs : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mdl-dl25r04w-03a-interieur-3000.webp",
+        4000: "/catalogue/scenes/spot-mdl-dl25r04w-03a-interieur-4000.webp",
+        6500: "/catalogue/scenes/spot-mdl-dl25r04w-03a-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-PR4WB" }],
+    productPhoto: true,
+    // Spot Midea 4W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mdl-pr4wb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MDL-DL25R04W-03J" }],
+    productPhoto: true,
+    // Spot Midea 4W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mdl-dl25r04w-03j-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MDL-PR4WB2" }],
+    productPhoto: true,
+    // Spot Midea 4W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mdl-pr4wb2-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-SP06WB" }],
+    productPhoto: true,
+    // Spot Midea 6W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mdl-sp06wb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MDL-DL30R06W-03A" },
+      { cct: 4000, ref: "MDL-DL30R06W-03A" },
+      { cct: 6500, ref: "MDL-DL30R06W-03A" },
+    ],
+    productPhoto: true,
+    // Spot Midea 6W 3 couleurs : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mdl-dl30r06w-03a-interieur-3000.webp",
+        4000: "/catalogue/scenes/spot-mdl-dl30r06w-03a-interieur-4000.webp",
+        6500: "/catalogue/scenes/spot-mdl-dl30r06w-03a-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-DL30R06W-03B" }],
+    productPhoto: true,
+    // Spot Midea 6W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mdl-dl30r06w-03b-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MDL-SP06WB2" }],
+    productPhoto: true,
+    // Spot Midea 6W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mdl-sp06wb2-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-DLM04R06W-02B" }],
+    productPhoto: true,
+    // Spot Midea 6W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mdl-dlm04r06w-02b-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-DL35R08W-03B" }],
+    productPhoto: true,
+    // Spot Midea 8W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mdl-dl35r08w-03b-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-DLS08WB" }],
+    productPhoto: true,
+    // Spot Midea 8W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mdl-dls08wb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-DLS50R09W65-01B" }],
+    productPhoto: true,
+    // Spot Midea 9W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mdl-dls50r09w65-01b-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-DLS50R09W65-01B2" }],
+    productPhoto: true,
+    // Spot Midea 9W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mdl-dls50r09w65-01b2-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MDL-DLS50R09W30-01J" }],
+    productPhoto: true,
+    // Spot Midea 9W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mdl-dls50r09w30-01j-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MDL-DLS50R09W65-01B22" }],
+    productPhoto: true,
+    // Spot Midea 9W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mdl-dls50r09w65-01b22-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-SP03WJ2" }],
+    productPhoto: true,
+    // Spot Midea 3W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mdl-sp03wj2-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MDL-SP03WJ" }],
+    productPhoto: true,
+    // Spot Midea 3W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mdl-sp03wj-interieur-3000.webp",
       },
     },
   },

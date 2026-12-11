@@ -34,6 +34,8 @@ export function ProductDetail({ product }: { product: Product }) {
   const [decor, setDecor] = useState<Decor | undefined>(() => (lights ? decorsOf(lights)[0] : undefined));
   const light = lights?.options[lightIndex];
   const lightScene = lights ? sceneFor(lights, lightIndex, decor) : undefined;
+  // Photo du produit lui-même (ERP), gardée à côté de la mise en scène quand le groupe le demande.
+  const productPhoto = lights?.productPhoto ? light?.image : undefined;
   const chosen = {
     id: light?.id ?? product.id,
     reference: light?.reference ?? product.reference,
@@ -123,7 +125,10 @@ export function ProductDetail({ product }: { product: Product }) {
                 decor={decor}
                 onIndexChange={setLightIndex}
                 onDecorChange={setDecor}
-                onZoom={() => zoomRef.current?.show()}
+                onZoom={() => {
+                  setImageIndex(0);
+                  zoomRef.current?.show();
+                }}
               />
             ) : product.images.length > 0 ? (
               <button
@@ -145,11 +150,26 @@ export function ProductDetail({ product }: { product: Product }) {
             )}
             <ProductZoom
               ref={zoomRef}
-              images={lightScene ? [lightScene] : product.images}
+              images={lightScene ? [lightScene, ...(productPhoto ? [productPhoto] : [])] : product.images}
               name={product.name}
-              index={lightScene ? 0 : imageIndex}
+              index={lightScene ? (productPhoto ? Math.min(imageIndex, 1) : 0) : imageIndex}
               onIndexChange={setImageIndex}
             />
+            {lightScene && productPhoto && (
+              <button
+                type="button"
+                onClick={() => {
+                  setImageIndex(1);
+                  zoomRef.current?.show();
+                }}
+                className="mt-4 flex min-h-11 cursor-zoom-in items-center gap-3 text-left text-sm text-fg-2 hover:text-fg"
+              >
+                <span className="relative block size-16 shrink-0 overflow-hidden border border-line-strong bg-platre">
+                  <Image src={productPhoto} alt="" fill sizes="64px" className="object-contain p-1" />
+                </span>
+                Voir la photo du produit
+              </button>
+            )}
             {!lights && product.images.length > 1 && (
               <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label="Photos du produit">
                 {product.images.map((src, index) => (
