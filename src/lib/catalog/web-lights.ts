@@ -2175,6 +2175,7 @@ export const lightGroups: LightGroup[] = [
       { cct: 6500, ref: "MDL-DL40R10W-03A" },
     ],
     productPhoto: true,
+    lighting: "3 couleurs avec l’interrupteur : 3000K, 4000K, 6500K",
     // Spot Midea 10W 3 couleurs : plusieurs spots identiques au plafond.
     scenes: {
       interieur: {
@@ -2261,6 +2262,7 @@ export const lightGroups: LightGroup[] = [
       { cct: 6500, ref: "MDL-DL25R04W-03A" },
     ],
     productPhoto: true,
+    lighting: "3 couleurs avec l’interrupteur : 3000K, 4000K, 6500K",
     // Spot Midea 4W 3 couleurs : plusieurs spots identiques au plafond.
     scenes: {
       interieur: {
@@ -2317,6 +2319,7 @@ export const lightGroups: LightGroup[] = [
       { cct: 6500, ref: "MDL-DL30R06W-03A" },
     ],
     productPhoto: true,
+    lighting: "3 couleurs avec l’interrupteur : 3000K, 4000K, 6500K",
     // Spot Midea 6W 3 couleurs : plusieurs spots identiques au plafond.
     scenes: {
       interieur: {
@@ -2448,6 +2451,8 @@ export function lightGroupFor(reference: string): LightGroup | undefined {
 /** Nom du site suivi du nombre de couleurs de lumière : « Applique LED Volute (2 couleurs dispo) ». */
 export function withColourCount(name: string, group: LightGroup | undefined): string {
   const count = group ? new Set(group.lights.map((l) => l.cct)).size : 0;
+  // Le nom dit déjà « 3 couleurs » (un seul spot qui change de teinte à l'interrupteur) : on ne le répète pas.
+  if (/\d couleurs/i.test(name)) return name;
   return count > 1 ? `${name} (${count} couleurs dispo)` : name;
 }
 
