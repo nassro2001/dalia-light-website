@@ -65,8 +65,8 @@ export function ProductDetail({ product }: { product: Product }) {
     setAdded(true);
   };
 
-  // Marque fournisseur (Ingelec, Zenitech, Midea) lue dans le nom du site.
-  const brandFound = /\b(Ingelec|Zenitech|Midea)\b/i.exec(chosen.name)?.[1];
+  // Marque fournisseur (Ingelec, Zenitech, Midea, Dalia, Eko) lue dans le nom du site.
+  const brandFound = /\b(Ingelec|Zenitech|Midea|Dalia|Eko)\b/i.exec(chosen.name)?.[1];
   const brand = brandFound && brandFound.charAt(0).toUpperCase() + brandFound.slice(1).toLowerCase();
   // Puissance écrite dans le nom : « Spot Midea 10W encastré » → 10 W.
   const watts = /(?:^|\s)(\d+(?:[.,]\d+)?)\s?W\b/i.exec(chosen.name)?.[1];

@@ -39,6 +39,8 @@ function plain(text: string) {
 const WORDS: Record<string, string> = {
   led: "LED",
   midea: "Midea",
+  dalia: "Dalia",
+  eko: "Eko",
   ingelec: "Ingelec",
   zenitech: "Zenitech",
   dpn: "DPN",
