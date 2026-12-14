@@ -3103,6 +3103,246 @@ export const lightGroups: LightGroup[] = [
       },
     },
   },
+  {
+    lights: [
+      { cct: 3000, ref: "MH10-9/9W" },
+      { cct: 4000, ref: "MH10-9/9W" },
+      { cct: 6500, ref: "MH10-9/9W" },
+    ],
+    lighting: "3 couleurs avec l’interrupteur : 3000K, 4000K, 6500K",
+    productPhoto: true,
+    // Spot Dalia 3 couleurs (une seule référence, interrupteur) : mise en scène, photo ERP en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mh10-9-9w-interieur-3000.webp",
+        4000: "/catalogue/scenes/spot-mh10-9-9w-interieur-4000.webp",
+        6500: "/catalogue/scenes/spot-mh10-9-9w-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH10-10/12W" },
+      { cct: 4000, ref: "MH10-10/12W" },
+      { cct: 6500, ref: "MH10-10/12W" },
+    ],
+    lighting: "3 couleurs avec l’interrupteur : 3000K, 4000K, 6500K",
+    productPhoto: true,
+    // Spot Dalia 3 couleurs (une seule référence, interrupteur) : mise en scène, photo ERP en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mh10-10-12w-interieur-3000.webp",
+        4000: "/catalogue/scenes/spot-mh10-10-12w-interieur-4000.webp",
+        6500: "/catalogue/scenes/spot-mh10-10-12w-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH10-9/15W" },
+      { cct: 4000, ref: "MH10-9/15W" },
+      { cct: 6500, ref: "MH10-9/15W" },
+    ],
+    lighting: "3 couleurs avec l’interrupteur : 3000K, 4000K, 6500K",
+    productPhoto: true,
+    // Spot Dalia 3 couleurs (une seule référence, interrupteur) : mise en scène, photo ERP en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mh10-9-15w-interieur-3000.webp",
+        4000: "/catalogue/scenes/spot-mh10-9-15w-interieur-4000.webp",
+        6500: "/catalogue/scenes/spot-mh10-9-15w-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH10-12/15W" },
+      { cct: 4000, ref: "MH10-12/15W" },
+      { cct: 6500, ref: "MH10-12/15W" },
+    ],
+    lighting: "3 couleurs avec l’interrupteur : 3000K, 4000K, 6500K",
+    productPhoto: true,
+    // Spot Dalia 3 couleurs (une seule référence, interrupteur) : mise en scène, photo ERP en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mh10-12-15w-interieur-3000.webp",
+        4000: "/catalogue/scenes/spot-mh10-12-15w-interieur-4000.webp",
+        6500: "/catalogue/scenes/spot-mh10-12-15w-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH10-13" },
+      { cct: 4000, ref: "MH10-13" },
+      { cct: 6500, ref: "MH10-13" },
+    ],
+    lighting: "3 couleurs avec l’interrupteur : 3000K, 4000K, 6500K",
+    productPhoto: true,
+    // Spot Dalia 3 couleurs (une seule référence, interrupteur) : mise en scène, photo ERP en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mh10-13-interieur-3000.webp",
+        4000: "/catalogue/scenes/spot-mh10-13-interieur-4000.webp",
+        6500: "/catalogue/scenes/spot-mh10-13-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [
+      { cct: 3000, ref: "MH10-14" },
+      { cct: 4000, ref: "MH10-14" },
+      { cct: 6500, ref: "MH10-14" },
+    ],
+    lighting: "3 couleurs avec l’interrupteur : 3000K, 4000K, 6500K",
+    productPhoto: true,
+    // Spot Dalia 3 couleurs (une seule référence, interrupteur) : mise en scène, photo ERP en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mh10-14-interieur-3000.webp",
+        4000: "/catalogue/scenes/spot-mh10-14-interieur-4000.webp",
+        6500: "/catalogue/scenes/spot-mh10-14-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "RAIL1MB" }],
+    lighting: "Selon les spots posés sur le rail",
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-rail1mb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "RAIL1MN" }],
+    lighting: "Selon les spots posés sur le rail",
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-rail1mn-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "RAIL2MN" }],
+    lighting: "Selon les spots posés sur le rail",
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-rail2mn-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MH56-3BB20W" }],
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mh56-3bb20w-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH42-2BJ20W" }],
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mh42-2bj20w-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MH42-19NB10W" }],
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mh42-19nb10w-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MH42-3NB20W" }],
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mh42-3nb20w-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MH56-3NB20W" }],
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mh56-3nb20w-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "SOLRGB1W" }],
+    lighting: "RGB, couleurs changeantes",
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      exterieur: {
+        6500: "/catalogue/scenes/spot-solrgb1w-exterieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "SOLR1W" }],
+    lighting: "Lumière rouge",
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      exterieur: {
+        6500: "/catalogue/scenes/spot-solr1w-exterieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "SOLV1W" }],
+    lighting: "Lumière verte",
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      exterieur: {
+        6500: "/catalogue/scenes/spot-solv1w-exterieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "SOLV3W" }],
+    lighting: "Lumière verte",
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      exterieur: {
+        6500: "/catalogue/scenes/spot-solv3w-exterieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "SOLV6W" }],
+    lighting: "Lumière verte",
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      exterieur: {
+        6500: "/catalogue/scenes/spot-solv6w-exterieur-6500.webp",
+      },
+    },
+  },
 ];
 
 const byRef = new Map<string, LightGroup>();
