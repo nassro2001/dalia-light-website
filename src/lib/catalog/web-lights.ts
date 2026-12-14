@@ -2629,6 +2629,156 @@ export const lightGroups: LightGroup[] = [
       },
     },
   },
+  {
+    lights: [{ cct: 6500, ref: "SP3WECB" }],
+    productPhoto: true,
+    // Spot Dalia 3W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-sp3wecb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "SP3WECJ" }],
+    productPhoto: true,
+    // Spot Dalia 3W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-sp3wecj-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "SP3WERB" }],
+    productPhoto: true,
+    // Spot Dalia 3W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-sp3werb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "SP3WERJ" }],
+    productPhoto: true,
+    // Spot Dalia 3W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-sp3werj-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "SP6WECB" }],
+    productPhoto: true,
+    // Spot Dalia 6W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-sp6wecb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "SP6WECJ" }],
+    productPhoto: true,
+    // Spot Dalia 6W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-sp6wecj-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "SP12WECB" }],
+    productPhoto: true,
+    // Spot Dalia 12W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-sp12wecb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "SP12WECJ" }],
+    productPhoto: true,
+    // Spot Dalia 12W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-sp12wecj-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "SP18WECB" }],
+    productPhoto: true,
+    // Spot Dalia 18W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-sp18wecb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "SP18WECJ" }],
+    productPhoto: true,
+    // Spot Dalia 18W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-sp18wecj-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "SP24WECB" }],
+    productPhoto: true,
+    // Spot Dalia 24W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-sp24wecb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "SP24WECJ" }],
+    productPhoto: true,
+    // Spot Dalia 24W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-sp24wecj-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "SP24WERB" }],
+    productPhoto: true,
+    // Spot Dalia 24W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-sp24werb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "SP24WERJ" }],
+    productPhoto: true,
+    // Spot Dalia 24W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-sp24werj-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH10-11/5WJ" }],
+    productPhoto: true,
+    // Spot Dalia 5W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mh10-11-5wj-interieur-3000.webp",
+      },
+    },
+  },
 ];
 
 const byRef = new Map<string, LightGroup>();
