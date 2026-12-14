@@ -2779,6 +2779,162 @@ export const lightGroups: LightGroup[] = [
       },
     },
   },
+  {
+    lights: [{ cct: 6500, ref: "SP6WACB" }],
+    productPhoto: true,
+    // Spot Dalia 6W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-sp6wacb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "SP6WACJ" }],
+    productPhoto: true,
+    // Spot Dalia 6W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-sp6wacj-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "SP6WARB" }],
+    productPhoto: true,
+    // Spot Dalia 6W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-sp6warb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "SP6WARJ" }],
+    productPhoto: true,
+    // Spot Dalia 6W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-sp6warj-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "SP18WACB" }],
+    productPhoto: true,
+    // Spot Dalia 18W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-sp18wacb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "SP18WACJ" }],
+    productPhoto: true,
+    // Spot Dalia 18W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-sp18wacj-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "SP18WARB" }],
+    productPhoto: true,
+    // Spot Dalia 18W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-sp18warb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "SP18WARJ" }],
+    productPhoto: true,
+    // Spot Dalia 18W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-sp18warj-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH42-27/N3000K" }],
+    productPhoto: true,
+    // Spot œil de chat 3W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mh42-27-n3000k-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MH56-11/N6500K" }],
+    productPhoto: true,
+    // Spot œil de chat 3W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mh56-11-n6500k-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "454561U" }],
+    productPhoto: true,
+    // Spot Zenitech 7W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-454561u-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "TST1050203557" }],
+    productPhoto: true,
+    // Spot Eko 12W : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-tst1050203557-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "1050204121" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    productPhoto: true,
+    // Spot Eko à ampoule : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-1050204121-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "TST1050203835" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    productPhoto: true,
+    // Spot Eko à ampoule : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-tst1050203835-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "TST1050204036" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    productPhoto: true,
+    // Spot Midea à ampoule : plusieurs spots identiques au plafond.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-tst1050204036-interieur-3000.webp",
+      },
+    },
+  },
 ];
 
 const byRef = new Map<string, LightGroup>();
