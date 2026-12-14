@@ -41,6 +41,8 @@ const WORDS: Record<string, string> = {
   midea: "Midea",
   dalia: "Dalia",
   carre: "carré",
+  bombe: "bombé",
+  ceramique: "céramique",
   carres: "carrés",
   eko: "Eko",
   ingelec: "Ingelec",

@@ -2928,10 +2928,178 @@ export const lightGroups: LightGroup[] = [
     bulb: true,
     lighting: "Ampoule changeable",
     productPhoto: true,
-    // Spot Midea à ampoule : plusieurs spots identiques au plafond.
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
     scenes: {
       interieur: {
         3000: "/catalogue/scenes/spot-tst1050204036-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH56-7WH" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mh56-7wh-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH56-8WH" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mh56-8wh-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH56-9WH" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mh56-9wh-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH56-7BK" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mh56-7bk-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH56-8BK" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mh56-8bk-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH56-9BK" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mh56-9bk-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH56-6BK" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mh56-6bk-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH56-20BK" }],
+    bulb: true,
+    lighting: "Ampoule changeable",
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/spot-mh56-20bk-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MH42-7/BLC10W" }],
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      exterieur: {
+        6500: "/catalogue/scenes/spot-mh42-7-blc10w-exterieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MH42-8/B10W" }],
+    lighting: "Lumière bleue",
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      exterieur: {
+        6500: "/catalogue/scenes/spot-mh42-8-b10w-exterieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MH42-1/J3W" }],
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      exterieur: {
+        3000: "/catalogue/scenes/spot-mh42-1-j3w-exterieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MH62-4B/SE" }],
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/spot-mh62-4b-se-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "SOLBLC1W" }],
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      exterieur: {
+        6500: "/catalogue/scenes/spot-solblc1w-exterieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "SOLJ1W" }],
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      exterieur: {
+        3000: "/catalogue/scenes/spot-solj1w-exterieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "SOLB1W" }],
+    lighting: "Lumière bleue",
+    productPhoto: true,
+    // Spot : mise en scène générée, photo ERP gardée en vignette.
+    scenes: {
+      exterieur: {
+        6500: "/catalogue/scenes/spot-solb1w-exterieur-6500.webp",
       },
     },
   },
