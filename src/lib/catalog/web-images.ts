@@ -329,10 +329,39 @@ export const sceneImages: Record<string, string | string[]> = {
 /** Marque d'une photo entière de l'ERP (voir photo-kind.ts) : elle remplit son cadre. */
 export const SCENE_MARK = "#scene";
 
+/**
+ * Détourages refaits à la main depuis la photo d'origine : ils remplacent la photo détourée de l'ERP, abîmée
+ * (ruban effacé, morceaux de décor). Clé : la référence. À retirer quand l'ERP aura de meilleures photos.
+ */
+export const cutoutImages: Record<string, string> = {
+  "2A/ROUGE": "/catalogue/detourees/ruban-2a-rouge.webp",
+  "2A/ORANGE": "/catalogue/detourees/ruban-2a-orange.webp",
+  "1A/6500K": "/catalogue/detourees/ruban-1a-6500k.webp",
+  "2A/3000K": "/catalogue/detourees/ruban-2a-3000k.webp",
+  "2A/6500K": "/catalogue/detourees/ruban-2a-6500k.webp",
+  "2A/RGB": "/catalogue/detourees/ruban-2a-rgb-vert.webp",
+  "2A/VERT": "/catalogue/detourees/ruban-2a-rgb-vert.webp",
+  "2A/F3000K": "/catalogue/detourees/ruban-2a-faible.webp",
+  "2A/F6500K": "/catalogue/detourees/ruban-2a-faible.webp",
+  "MDL-STS6W30-01": "/catalogue/detourees/ruban-midea-1a.webp",
+  "MDL-STS6W30-02": "/catalogue/detourees/ruban-midea-1a.webp",
+  "MDL-SL06W-02/MDL-STS7,5W-04": "/catalogue/detourees/ruban-midea-1a.webp",
+  "MDL-STD9W65-01": "/catalogue/detourees/ruban-midea-2a.webp",
+  "MDL-SL08W-02": "/catalogue/detourees/ruban-midea-2a.webp",
+  "MDL-STD12W-02": "/catalogue/detourees/ruban-midea-3a.webp",
+  "MDL-STD12W-03": "/catalogue/detourees/ruban-midea-3a.webp",
+  "TC/3000K": "/catalogue/detourees/tube-carre.webp",
+  "TC/BLEU": "/catalogue/detourees/tube-carre.webp",
+  "TC/ORANGE": "/catalogue/detourees/tube-carre.webp",
+  "TC/ROUGE": "/catalogue/detourees/tube-carre.webp",
+  "TC/VERT": "/catalogue/detourees/tube-carre-vert.webp",
+};
+
 /** Les photos d'un article pour le site : la mise en scène du site d'abord, puis celles de l'ERP. */
 export function webImages(id: string, reference: string, erpImages: string[]): string[] {
   const scenes = sceneImages[id] ?? sceneImages[reference] ?? [];
-  return [...(Array.isArray(scenes) ? scenes : [scenes]), ...erpImages];
+  const cutout = cutoutImages[reference];
+  return [...(Array.isArray(scenes) ? scenes : [scenes]), ...(cutout ? [cutout] : erpImages)];
 }
 
 /** Une photo de mise en scène remplit son cadre ; une photo détourée se pose sur le fond plâtre. */
