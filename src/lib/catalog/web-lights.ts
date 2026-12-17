@@ -3078,7 +3078,7 @@ export const lightGroups: LightGroup[] = [
     // Spot : mise en scène générée, photo ERP gardée en vignette.
     scenes: {
       exterieur: {
-        6500: "/catalogue/scenes/spot-solblc1w-exterieur-6500.webp",
+        6500: "/catalogue/scenes/spot-solblc1w-exterieur-6500-v2.webp",
       },
     },
   },
@@ -3088,7 +3088,7 @@ export const lightGroups: LightGroup[] = [
     // Spot : mise en scène générée, photo ERP gardée en vignette.
     scenes: {
       exterieur: {
-        3000: "/catalogue/scenes/spot-solj1w-exterieur-3000.webp",
+        3000: "/catalogue/scenes/spot-solj1w-exterieur-3000-v2.webp",
       },
     },
   },
@@ -3099,7 +3099,7 @@ export const lightGroups: LightGroup[] = [
     // Spot : mise en scène générée, photo ERP gardée en vignette.
     scenes: {
       exterieur: {
-        6500: "/catalogue/scenes/spot-solb1w-exterieur-6500.webp",
+        6500: "/catalogue/scenes/spot-solb1w-exterieur-6500-v2.webp",
       },
     },
   },
@@ -3295,7 +3295,7 @@ export const lightGroups: LightGroup[] = [
     // Spot : mise en scène générée, photo ERP gardée en vignette.
     scenes: {
       exterieur: {
-        6500: "/catalogue/scenes/spot-solrgb1w-exterieur-6500.webp",
+        6500: "/catalogue/scenes/spot-solrgb1w-exterieur-6500-v2.webp",
       },
     },
   },
@@ -3306,7 +3306,7 @@ export const lightGroups: LightGroup[] = [
     // Spot : mise en scène générée, photo ERP gardée en vignette.
     scenes: {
       exterieur: {
-        6500: "/catalogue/scenes/spot-solr1w-exterieur-6500.webp",
+        6500: "/catalogue/scenes/spot-solr1w-exterieur-6500-v2.webp",
       },
     },
   },
@@ -3317,7 +3317,7 @@ export const lightGroups: LightGroup[] = [
     // Spot : mise en scène générée, photo ERP gardée en vignette.
     scenes: {
       exterieur: {
-        6500: "/catalogue/scenes/spot-solv1w-exterieur-6500.webp",
+        6500: "/catalogue/scenes/spot-solv1w-exterieur-6500-v2.webp",
       },
     },
   },
@@ -3328,7 +3328,7 @@ export const lightGroups: LightGroup[] = [
     // Spot : mise en scène générée, photo ERP gardée en vignette.
     scenes: {
       exterieur: {
-        6500: "/catalogue/scenes/spot-solv3w-exterieur-6500.webp",
+        6500: "/catalogue/scenes/spot-solv3w-exterieur-6500-v2.webp",
       },
     },
   },
@@ -3339,7 +3339,7 @@ export const lightGroups: LightGroup[] = [
     // Spot : mise en scène générée, photo ERP gardée en vignette.
     scenes: {
       exterieur: {
-        6500: "/catalogue/scenes/spot-solv6w-exterieur-6500.webp",
+        6500: "/catalogue/scenes/spot-solv6w-exterieur-6500-v2.webp",
       },
     },
   },
@@ -3359,7 +3359,7 @@ export const lightGroups: LightGroup[] = [
     // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
     scenes: {
       interieur: {
-        3000: "/catalogue/scenes/ruban-2a-3000k-interieur-3000.webp",
+        3000: "/catalogue/scenes/ruban-2a-3000k-interieur-3000-v2.webp",
       },
     },
   },
@@ -3369,7 +3369,7 @@ export const lightGroups: LightGroup[] = [
     // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
     scenes: {
       interieur: {
-        6500: "/catalogue/scenes/ruban-2a-6500k-interieur-6500.webp",
+        6500: "/catalogue/scenes/ruban-2a-6500k-interieur-6500-v2.webp",
       },
     },
   },
@@ -3380,7 +3380,7 @@ export const lightGroups: LightGroup[] = [
     // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
     scenes: {
       exterieur: {
-        3000: "/catalogue/scenes/ruban-2a-orange-exterieur-3000.webp",
+        3000: "/catalogue/scenes/ruban-2a-orange-exterieur-3000-v2.webp",
       },
     },
   },
@@ -3391,7 +3391,7 @@ export const lightGroups: LightGroup[] = [
     // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
     scenes: {
       interieur: {
-        6500: "/catalogue/scenes/ruban-2a-rgb-interieur-6500.webp",
+        6500: "/catalogue/scenes/ruban-2a-rgb-interieur-6500-v2.webp",
       },
     },
   },
@@ -3413,7 +3413,7 @@ export const lightGroups: LightGroup[] = [
     // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
     scenes: {
       exterieur: {
-        6500: "/catalogue/scenes/ruban-2a-vert-exterieur-6500.webp",
+        6500: "/catalogue/scenes/ruban-2a-vert-exterieur-6500-v2.webp",
       },
     },
   },
@@ -3424,7 +3424,7 @@ export const lightGroups: LightGroup[] = [
     // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
     scenes: {
       interieur: {
-        6500: "/catalogue/scenes/ruban-2a-violet-interieur-6500.webp",
+        6500: "/catalogue/scenes/ruban-2a-violet-interieur-6500-v2.webp",
       },
     },
   },
@@ -3434,7 +3434,7 @@ export const lightGroups: LightGroup[] = [
     // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
     scenes: {
       interieur: {
-        3000: "/catalogue/scenes/ruban-mdl-sts6w30-02-interieur-3000.webp",
+        3000: "/catalogue/scenes/ruban-mdl-sts6w30-02-interieur-3000-v2.webp",
       },
     },
   },
@@ -3444,7 +3444,7 @@ export const lightGroups: LightGroup[] = [
     // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
     scenes: {
       interieur: {
-        6500: "/catalogue/scenes/ruban-mdl-sl06w-02-mdl-sts7-5w-04-interieur-6500.webp",
+        6500: "/catalogue/scenes/ruban-mdl-sl06w-02-mdl-sts7-5w-04-interieur-6500-v2.webp",
       },
     },
   },
@@ -3454,7 +3454,144 @@ export const lightGroups: LightGroup[] = [
     // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
     scenes: {
       interieur: {
-        3000: "/catalogue/scenes/ruban-mdl-sts6w30-01-interieur-3000.webp",
+        3000: "/catalogue/scenes/ruban-mdl-sts6w30-01-interieur-3000-v2.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-STD9W65-01" }],
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/ruban-mdl-std9w65-01-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-SL08W-02" }],
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/ruban-mdl-sl08w-02-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-STD12W-02" }],
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/ruban-mdl-std12w-02-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-STD12W-03" }],
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/ruban-mdl-std12w-03-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "TC/3000K" }],
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/ruban-tc-3000k-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "TC/BLEU" }],
+    lighting: "Lumière bleue",
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      exterieur: {
+        6500: "/catalogue/scenes/ruban-tc-bleu-exterieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "TC/ORANGE" }],
+    lighting: "Lumière orange",
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      exterieur: {
+        3000: "/catalogue/scenes/ruban-tc-orange-exterieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "TC/ROUGE" }],
+    lighting: "Lumière rouge",
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/ruban-tc-rouge-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "TC/VERT" }],
+    lighting: "Lumière verte",
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      exterieur: {
+        6500: "/catalogue/scenes/ruban-tc-vert-exterieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "TR/6500K" }],
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      exterieur: {
+        6500: "/catalogue/scenes/ruban-tr-6500k-exterieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "TR/BLEU" }],
+    lighting: "Lumière bleue",
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/ruban-tr-bleu-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "TR/ORANGE" }],
+    lighting: "Lumière orange",
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      exterieur: {
+        3000: "/catalogue/scenes/ruban-tr-orange-exterieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "TR/VERT" }],
+    lighting: "Lumière verte",
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      exterieur: {
+        6500: "/catalogue/scenes/ruban-tr-vert-exterieur-6500.webp",
       },
     },
   },
