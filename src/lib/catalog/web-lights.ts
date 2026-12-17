@@ -3343,6 +3343,121 @@ export const lightGroups: LightGroup[] = [
       },
     },
   },
+  {
+    lights: [{ cct: 6500, ref: "1A/6500K" }],
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/ruban-1a-6500k-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "2A/3000K" }],
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/ruban-2a-3000k-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "2A/6500K" }],
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/ruban-2a-6500k-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "2A/ORANGE" }],
+    lighting: "Lumière orange",
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      exterieur: {
+        3000: "/catalogue/scenes/ruban-2a-orange-exterieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "2A/RGB" }],
+    lighting: "RGB, couleurs changeantes",
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/ruban-2a-rgb-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "2A/ROUGE" }],
+    lighting: "Lumière rouge",
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/ruban-2a-rouge-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "2A/VERT" }],
+    lighting: "Lumière verte",
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      exterieur: {
+        6500: "/catalogue/scenes/ruban-2a-vert-exterieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "2A/VIOLET" }],
+    lighting: "Lumière violette",
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/ruban-2a-violet-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MDL-STS6W30-02" }],
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/ruban-mdl-sts6w30-02-interieur-3000.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 6500, ref: "MDL-SL06W-02/MDL-STS7,5W-04" }],
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      interieur: {
+        6500: "/catalogue/scenes/ruban-mdl-sl06w-02-mdl-sts7-5w-04-interieur-6500.webp",
+      },
+    },
+  },
+  {
+    lights: [{ cct: 3000, ref: "MDL-STS6W30-01" }],
+    productPhoto: true,
+    // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
+    scenes: {
+      interieur: {
+        3000: "/catalogue/scenes/ruban-mdl-sts6w30-01-interieur-3000.webp",
+      },
+    },
+  },
 ];
 
 const byRef = new Map<string, LightGroup>();

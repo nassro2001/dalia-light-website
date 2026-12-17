@@ -1,7 +1,7 @@
 import { cacheLife, cacheTag } from "next/cache";
 import { categoryLabel, productLabel } from "./families";
 import { markScenes } from "./photo-kind";
-import { webImages } from "./web-images";
+import { cutoutImages, webImages } from "./web-images";
 import { webNames } from "./web-names";
 import { webDescriptions } from "./web-descriptions";
 import { isSecondaryLight, lightGroupFor, withColourCount, type LightGroup } from "./web-lights";
@@ -97,7 +97,7 @@ function toProduct(p: ErpProduct): Product {
       ? {
           options: group.lights
             .filter((l) => l.ref === p.reference)
-            .map((l) => ({ cct: l.cct, reference: p.reference, id: p.id, image: p.images[0] })),
+            .map((l) => ({ cct: l.cct, reference: p.reference, id: p.id, image: cutoutImages[p.reference] ?? p.images[0] })),
           scenes: group.scenes,
           bulb: group.bulb,
           lighting: group.lighting,
@@ -124,7 +124,7 @@ async function withLightOptions(product: Product): Promise<Product> {
     }
     const res = await readJson<ErpProductPage>(`/products?${new URLSearchParams({ search: light.ref, limit: "10" })}`, empty);
     const row = res.data.find((r) => r.reference === light.ref);
-    if (row) options.push({ cct: light.cct, reference: row.reference, id: row.id, image: row.images[0] });
+    if (row) options.push({ cct: light.cct, reference: row.reference, id: row.id, image: cutoutImages[row.reference] ?? row.images[0] });
   }
   return { ...product, lights: { ...product.lights, options } };
 }
