@@ -3349,7 +3349,7 @@ export const lightGroups: LightGroup[] = [
     // Ruban LED : posé et allumé dans un décor, photo du produit en vignette.
     scenes: {
       interieur: {
-        6500: "/catalogue/scenes/ruban-1a-6500k-interieur-6500.webp",
+        6500: "/catalogue/scenes/ruban-1a-6500k-interieur-6500-v2.webp",
       },
     },
   },
